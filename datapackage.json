@@ -2,7 +2,7 @@
   "name": "driveclue-open-data",
   "title": "DriveClue open data",
   "homepage": "https://driveclue.com/data",
-  "version": "2026-11-24",
+  "version": "2026-12-07",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -20,7 +20,7 @@
   ],
   "sources": [
     {
-      "title": "NHTSA owner complaints, recalls and 5-Star Safety Ratings",
+      "title": "NHTSA recalls",
       "path": "https://www.nhtsa.gov/nhtsa-datasets-and-apis"
     },
     {
@@ -34,6 +34,10 @@
     {
       "title": "NHTSA owner complaint flat files (FLAT_CMPL)",
       "path": "https://static.nhtsa.gov/odi/ffdd/cmpl/CMPL.txt"
+    },
+    {
+      "title": "NHTSA recall flat file (FLAT_RCL), for vehicles potentially affected",
+      "path": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip"
     },
     {
       "title": "DVSA MOT anonymised data, 2025 test results and items",
@@ -303,6 +307,203 @@
             "name": "state_complaints",
             "type": "integer",
             "description": "All complaints from the state's owners, each counted once."
+          }
+        ]
+      }
+    },
+    {
+      "name": "car-recalls-2026",
+      "title": "Car recalls of 2026: every NHTSA and Transport Canada recall, by model: NHTSA recalls",
+      "description": "One row per NHTSA recall filed in 2026 that names a car DriveClue tracks.",
+      "path": "data/car-recalls-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "homepage": "https://driveclue.com/data/car-recalls-2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "campaign",
+            "type": "string",
+            "description": "NHTSA recall campaign number (26V123000)."
+          },
+          {
+            "name": "filed",
+            "type": "string",
+            "description": "Date NHTSA received the manufacturer's recall report, YYYY-MM-DD."
+          },
+          {
+            "name": "manufacturer",
+            "type": "string",
+            "description": "The company that filed the recall, as NHTSA's recall file names it. Blank until the recall reaches that file."
+          },
+          {
+            "name": "vehicles_potentially_affected",
+            "type": "integer",
+            "description": "NHTSA's count of vehicles potentially affected, for every make and model in the recall, including any DriveClue doesn't track. Blank without a count."
+          },
+          {
+            "name": "makes",
+            "type": "string",
+            "description": "Makes the recall names, separated by semicolons (Ford; Lincoln)."
+          },
+          {
+            "name": "models",
+            "type": "string",
+            "description": "Models and model years the recall names, separated by semicolons (2025–2026 Ford F-150; 2025 Ford Bronco)."
+          },
+          {
+            "name": "component",
+            "type": "string",
+            "description": "The component NHTSA lists, as filed (AIR BAGS: FRONTAL: DRIVER SIDE)."
+          },
+          {
+            "name": "problem_areas",
+            "type": "string",
+            "description": "The parts of the car the component names, in plain words, separated by semicolons."
+          },
+          {
+            "name": "serious",
+            "type": "boolean",
+            "description": "true for recalls that tell owners to park the car, or that involve air bags, fuel, brakes or steering (the Lemon Score's rule)."
+          },
+          {
+            "name": "park_it",
+            "type": "boolean",
+            "description": "true when the recall tells owners to park the car and not drive it until it's repaired."
+          },
+          {
+            "name": "summary",
+            "type": "string",
+            "description": "NHTSA's summary of the defect."
+          },
+          {
+            "name": "nhtsa_url",
+            "type": "string",
+            "description": "The recall's page on nhtsa.gov."
+          }
+        ]
+      }
+    },
+    {
+      "name": "car-recalls-2026-by-model",
+      "title": "Car recalls of 2026: every NHTSA and Transport Canada recall, by model: NHTSA recalls by model",
+      "description": "One row per NHTSA recall and model it names.",
+      "path": "data/car-recalls-2026-by-model.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "homepage": "https://driveclue.com/data/car-recalls-2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "campaign",
+            "type": "string",
+            "description": "NHTSA recall campaign number (26V123000)."
+          },
+          {
+            "name": "filed",
+            "type": "string",
+            "description": "Date NHTSA received the manufacturer's recall report, YYYY-MM-DD."
+          },
+          {
+            "name": "make",
+            "type": "string",
+            "description": "Make, as DriveClue names it (Toyota, Mercedes-Benz)."
+          },
+          {
+            "name": "model",
+            "type": "string",
+            "description": "Model, as DriveClue names it."
+          },
+          {
+            "name": "first_year",
+            "type": "integer",
+            "description": "Oldest model year of the model the recall names."
+          },
+          {
+            "name": "last_year",
+            "type": "integer",
+            "description": "Newest model year of the model the recall names."
+          },
+          {
+            "name": "serious",
+            "type": "boolean",
+            "description": "true for recalls that tell owners to park the car, or that involve air bags, fuel, brakes or steering (the Lemon Score's rule)."
+          },
+          {
+            "name": "park_it",
+            "type": "boolean",
+            "description": "true when the recall tells owners to park the car and not drive it until it's repaired."
+          },
+          {
+            "name": "page_url",
+            "type": "string",
+            "description": "The model's page on DriveClue, with every year's numbers."
+          }
+        ]
+      }
+    },
+    {
+      "name": "canada-recalls-2026",
+      "title": "Car recalls of 2026: every NHTSA and Transport Canada recall, by model: Transport Canada recalls by model",
+      "description": "One row per Transport Canada recall dated 2026 and model it names.",
+      "path": "data/canada-recalls-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "homepage": "https://driveclue.com/data/car-recalls-2026",
+      "schema": {
+        "fields": [
+          {
+            "name": "recall_number",
+            "type": "string",
+            "description": "Transport Canada recall number (2026-123)."
+          },
+          {
+            "name": "date",
+            "type": "string",
+            "description": "The recall's date in Transport Canada's database, YYYY-MM-DD."
+          },
+          {
+            "name": "make",
+            "type": "string",
+            "description": "Make, as DriveClue names it (Toyota, Mercedes-Benz)."
+          },
+          {
+            "name": "model",
+            "type": "string",
+            "description": "Model, as DriveClue names it."
+          },
+          {
+            "name": "first_year",
+            "type": "integer",
+            "description": "Oldest model year of the model the recall names."
+          },
+          {
+            "name": "last_year",
+            "type": "integer",
+            "description": "Newest model year of the model the recall names."
+          },
+          {
+            "name": "system",
+            "type": "string",
+            "description": "The system Transport Canada files the recall under (Seats And Restraints, Electrical). Blank when it gives none."
+          },
+          {
+            "name": "compliance",
+            "type": "boolean",
+            "description": "true for compliance recalls: the car breaks a Canadian regulation rather than having a safety defect."
+          },
+          {
+            "name": "transport_canada_url",
+            "type": "string",
+            "description": "The recall's page in Transport Canada's Vehicle Recalls Database."
+          },
+          {
+            "name": "page_url",
+            "type": "string",
+            "description": "The model's page on DriveClue, with every year's numbers."
           }
         ]
       }

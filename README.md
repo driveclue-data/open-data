@@ -4,13 +4,14 @@
 
 Free datasets on used car reliability, car recalls, owner complaints and UK MOT results, from [DriveClue](https://driveclue.com). They hold the numbers behind DriveClue's reports, built from public government records (NHTSA, Transport Canada, the U.S. EPA and DVSA). Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-This repository is a snapshot taken 2026-11-24. The live files, updated as the agencies add records, are at https://driveclue.com/data.
+This repository is a snapshot taken 2026-12-07. The live files, updated as the agencies add records, are at https://driveclue.com/data.
 
 | Dataset | Files | Rows |
 | --- | --- | --- |
-| [Used car reliability by model year: complaints, recalls and Lemon Scores](#used-car-reliability) | [used-car-reliability.csv](data/used-car-reliability.csv) | 7,723 |
+| [Used car reliability by model year: complaints, recalls and Lemon Scores](#used-car-reliability) | [used-car-reliability.csv](data/used-car-reliability.csv) | 7,715 |
 | [At what mileage car problems start: owner-reported mileage by model year and problem area](#car-problem-mileage) | [car-problem-mileage.csv](data/car-problem-mileage.csv) | 3,088 |
-| [Car complaints by U.S. state: NHTSA owner complaints by state, model and problem area](#car-complaints-by-state) | [car-complaints-by-state-and-model.csv](data/car-complaints-by-state-and-model.csv)<br>[car-complaints-by-state-and-area.csv](data/car-complaints-by-state-and-area.csv) | 18,547<br>1,285 |
+| [Car complaints by U.S. state: NHTSA owner complaints by state, model and problem area](#car-complaints-by-state) | [car-complaints-by-state-and-model.csv](data/car-complaints-by-state-and-model.csv)<br>[car-complaints-by-state-and-area.csv](data/car-complaints-by-state-and-area.csv) | 18,692<br>1,286 |
+| [Car recalls of 2026: every NHTSA and Transport Canada recall, by model](#car-recalls-2026) | [car-recalls-2026.csv](data/car-recalls-2026.csv)<br>[car-recalls-2026-by-model.csv](data/car-recalls-2026-by-model.csv)<br>[canada-recalls-2026.csv](data/canada-recalls-2026.csv) | 309<br>668<br>563 |
 | [UK MOT failure rates by make, model and year first used (2025)](#uk-mot-failure-rates) | [uk-mot-2025-failure-rates.csv](data/uk-mot-2025-failure-rates.csv) | 4,225 |
 
 <a id="used-car-reliability"></a>
@@ -26,7 +27,7 @@ Report built from it: [Lemon Score: how used cars are scored](https://driveclue.
 
 #### [used-car-reliability.csv](data/used-car-reliability.csv)
 
-One row per model year with a Lemon Score or NHTSA complaint data. 7,723 rows.
+One row per model year with a Lemon Score or NHTSA complaint data. 7,715 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -148,7 +149,7 @@ Report built from it: [Car complaints by state](https://driveclue.com/lemon-scor
 
 #### [car-complaints-by-state-and-model.csv](data/car-complaints-by-state-and-model.csv)
 
-One row per state and model with at least one complaint. 18,547 rows.
+One row per state and model with at least one complaint. 18,692 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -161,7 +162,7 @@ One row per state and model with at least one complaint. 18,547 rows.
 
 #### [car-complaints-by-state-and-area.csv](data/car-complaints-by-state-and-area.csv)
 
-One row per state and problem area. 1,285 rows.
+One row per state and problem area. 1,286 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -194,6 +195,100 @@ One row per state and problem area. 1,285 rows.
 > DriveClue, "Car complaints by U.S. state: NHTSA owner complaints by state, model and problem area", https://driveclue.com/data/car-complaints-by-state, licensed CC BY 4.0
 
 Updates: Rebuilt after NHTSA's complaint files are read on the 3rd of each month. Questions, corrections or a custom cut of the data: hello@driveclue.com.
+
+<a id="car-recalls-2026"></a>
+
+## Car recalls of 2026: every NHTSA and Transport Canada recall, by model
+
+Every safety recall filed with the U.S. National Highway Traffic Safety Administration (NHTSA) in 2026 for the cars, SUVs, pickups and vans DriveClue tracks, and every Transport Canada recall of the same cars dated 2026, in three files. The first has one row per NHTSA recall: the date it was filed, the manufacturer, NHTSA's count of vehicles potentially affected, the makes, models and model years it names, the component, the problem areas in plain words, whether it's serious or tells owners to park the car, and NHTSA's summary. The second has one row per recall and model, for counting recalls by model or brand. The third lists Transport Canada's recalls by model. These are the recalls behind DriveClue's report on the most-recalled cars of 2026, and the files grow as the year's recalls come in.
+
+Source page, always the latest version: https://driveclue.com/data/car-recalls-2026
+Report built from it: [The most-recalled cars of 2026](https://driveclue.com/lemon-score/most-recalled-cars-2026)
+
+### Files
+
+#### [car-recalls-2026.csv](data/car-recalls-2026.csv)
+
+One row per NHTSA recall filed in 2026 that names a car DriveClue tracks. 309 rows.
+
+| Column | Type | What it holds |
+| --- | --- | --- |
+| `campaign` | string | NHTSA recall campaign number (26V123000). |
+| `filed` | string | Date NHTSA received the manufacturer's recall report, YYYY-MM-DD. |
+| `manufacturer` | string | The company that filed the recall, as NHTSA's recall file names it. Blank until the recall reaches that file. |
+| `vehicles_potentially_affected` | integer | NHTSA's count of vehicles potentially affected, for every make and model in the recall, including any DriveClue doesn't track. Blank without a count. |
+| `makes` | string | Makes the recall names, separated by semicolons (Ford; Lincoln). |
+| `models` | string | Models and model years the recall names, separated by semicolons (2025–2026 Ford F-150; 2025 Ford Bronco). |
+| `component` | string | The component NHTSA lists, as filed (AIR BAGS: FRONTAL: DRIVER SIDE). |
+| `problem_areas` | string | The parts of the car the component names, in plain words, separated by semicolons. |
+| `serious` | boolean | true for recalls that tell owners to park the car, or that involve air bags, fuel, brakes or steering (the Lemon Score's rule). |
+| `park_it` | boolean | true when the recall tells owners to park the car and not drive it until it's repaired. |
+| `summary` | string | NHTSA's summary of the defect. |
+| `nhtsa_url` | string | The recall's page on nhtsa.gov. |
+
+#### [car-recalls-2026-by-model.csv](data/car-recalls-2026-by-model.csv)
+
+One row per NHTSA recall and model it names. 668 rows.
+
+| Column | Type | What it holds |
+| --- | --- | --- |
+| `campaign` | string | NHTSA recall campaign number (26V123000). |
+| `filed` | string | Date NHTSA received the manufacturer's recall report, YYYY-MM-DD. |
+| `make` | string | Make, as DriveClue names it (Toyota, Mercedes-Benz). |
+| `model` | string | Model, as DriveClue names it. |
+| `first_year` | integer | Oldest model year of the model the recall names. |
+| `last_year` | integer | Newest model year of the model the recall names. |
+| `serious` | boolean | true for recalls that tell owners to park the car, or that involve air bags, fuel, brakes or steering (the Lemon Score's rule). |
+| `park_it` | boolean | true when the recall tells owners to park the car and not drive it until it's repaired. |
+| `page_url` | string | The model's page on DriveClue, with every year's numbers. |
+
+#### [canada-recalls-2026.csv](data/canada-recalls-2026.csv)
+
+One row per Transport Canada recall dated 2026 and model it names. 563 rows.
+
+| Column | Type | What it holds |
+| --- | --- | --- |
+| `recall_number` | string | Transport Canada recall number (2026-123). |
+| `date` | string | The recall's date in Transport Canada's database, YYYY-MM-DD. |
+| `make` | string | Make, as DriveClue names it (Toyota, Mercedes-Benz). |
+| `model` | string | Model, as DriveClue names it. |
+| `first_year` | integer | Oldest model year of the model the recall names. |
+| `last_year` | integer | Newest model year of the model the recall names. |
+| `system` | string | The system Transport Canada files the recall under (Seats And Restraints, Electrical). Blank when it gives none. |
+| `compliance` | boolean | true for compliance recalls: the car breaks a Canadian regulation rather than having a safety defect. |
+| `transport_canada_url` | string | The recall's page in Transport Canada's Vehicle Recalls Database. |
+| `page_url` | string | The model's page on DriveClue, with every year's numbers. |
+
+### How it was made
+
+- Recalls come from NHTSA's records for each model year DriveClue tracks, and Canadian recalls from Transport Canada's Vehicle Recalls Database. A recall belongs to 2026 when NHTSA received the manufacturer's report in 2026, or when Transport Canada dated it 2026.
+- A recall is one campaign number. It names each model once, with the oldest and newest model year it covers.
+- Vehicles potentially affected come from NHTSA's recall file: one number per recall, covering every make and model in it. That's why the count sits on the recall and not on each model, where a recall shared by two brands would count twice.
+- BMW trims count toward their series: a 328i counts toward the 3 Series, as on DriveClue's pages.
+- Serious uses the Lemon Score's rule: a park-it warning, or a recall of air bags, brakes, steering or fuel.
+
+### What it can't tell you
+
+- Only the cars, SUVs, pickups and vans DriveClue tracks are here, without commercial trucks: recalls of motorcycles, buses, tires or equipment are left out, and so are the models of a recall that DriveClue doesn't track.
+- A recall can take weeks to reach NHTSA's recall file, so the newest ones have no manufacturer or vehicle count yet.
+- A car in two recalls counts twice in a sum of vehicles affected.
+- Most Canadian recalls match a U.S. recall, but not one for one, so don't add the U.S. and Canadian files together.
+
+### Sources
+
+- [NHTSA recalls](https://www.nhtsa.gov/nhtsa-datasets-and-apis) (U.S. government work, public domain)
+- [NHTSA recall flat file (FLAT_RCL), for vehicles potentially affected](https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip) (U.S. government work, public domain)
+- [Transport Canada Vehicle Recalls Database](https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv) (Open Government Licence – Canada)
+
+Contains information licensed under the Open Government Licence – Canada (https://open.canada.ca/en/open-government-licence-canada).
+
+### Licence and credit
+
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Please credit DriveClue with a link to https://driveclue.com/data/car-recalls-2026:
+
+> DriveClue, "Car recalls of 2026: every NHTSA and Transport Canada recall, by model", https://driveclue.com/data/car-recalls-2026, licensed CC BY 4.0
+
+Updates: Rebuilt from the latest stored recalls every day. NHTSA's vehicle counts are read again every Wednesday. Questions, corrections or a custom cut of the data: hello@driveclue.com.
 
 <a id="uk-mot-failure-rates"></a>
 
