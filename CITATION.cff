@@ -6,8 +6,8 @@ authors:
   - name: "DriveClue"
     website: "https://driveclue.com"
     email: "hello@driveclue.com"
-version: "2026-12-07"
-date-released: "2026-12-07"
+version: "2026-12-08"
+date-released: "2026-12-08"
 license: CC-BY-4.0
 doi: "10.5281/zenodo.24514821"
 url: "https://driveclue.com/data"

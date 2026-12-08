@@ -242,7 +242,6 @@ recall_number,date,make,model,first_year,last_year,system,compliance,transport_c
 2026-202,2026-04-22,Volkswagen,Taos,2025,2026,Fuel System,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026202,https://driveclue.com/research/volkswagen/taos
 2026-205,2026-04-23,Dodge,Charger,2024,2025,Visual System,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026205,https://driveclue.com/research/dodge/charger
 2026-205,2026-04-23,Jeep,Wagoneer S,2024,2025,Visual System,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026205,https://driveclue.com/research/jeep/wagoneer-s
-2026-206,2026-04-23,Land Rover,Defender,2026,2026,Fuel System,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026206,https://driveclue.com/research/land-rover/defender
 2026-208,2026-04-24,Audi,Q5,2025,2025,Seats And Restraints,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026208,https://driveclue.com/research/audi/q5
 2026-211,2026-04-28,Ford,Bronco,2024,2026,Seats And Restraints,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026211,https://driveclue.com/research/ford/bronco
 2026-211,2026-04-28,Ford,Ranger,2024,2026,Seats And Restraints,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026211,https://driveclue.com/research/ford/ranger
@@ -257,8 +256,6 @@ recall_number,date,make,model,first_year,last_year,system,compliance,transport_c
 2026-221,2026-05-05,Tesla,Model Y,2020,2023,Visual System,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026221,https://driveclue.com/research/tesla/model-y
 2026-224,2026-05-07,Jeep,Cherokee,2019,2023,Powertrain,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026224,https://driveclue.com/research/jeep/cherokee
 2026-225,2026-05-07,Ram,2500,2023,2026,Powertrain,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026225,https://driveclue.com/research/ram/2500
-2026-226,2026-05-07,Chevrolet,Silverado,2026,2026,Powertrain,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026226,https://driveclue.com/research/chevrolet/silverado
-2026-226,2026-05-07,GMC,Sierra,2026,2026,Powertrain,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026226,https://driveclue.com/research/gmc/sierra
 2026-227,2026-05-12,Land Rover,Range Rover,2026,2026,Seats And Restraints,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026227,https://driveclue.com/research/land-rover/range-rover
 2026-227,2026-05-12,Land Rover,Range Rover Velar,2026,2026,Seats And Restraints,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026227,https://driveclue.com/research/land-rover/range-rover-velar
 2026-229,2026-05-12,Ford,Bronco,2021,2022,Structure,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026229,https://driveclue.com/research/ford/bronco
@@ -269,8 +266,8 @@ recall_number,date,make,model,first_year,last_year,system,compliance,transport_c
 2026-232,2026-05-14,Chevrolet,Tahoe,2025,2026,Wheels,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026232,https://driveclue.com/research/chevrolet/tahoe
 2026-232,2026-05-14,GMC,Yukon,2025,2026,Wheels,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026232,https://driveclue.com/research/gmc/yukon
 2026-232,2026-05-14,GMC,Yukon XL,2025,2026,Wheels,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026232,https://driveclue.com/research/gmc/yukon-xl
-2026-233,2026-05-14,Acura,ZDX,2024,2024,Brakes,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026233,https://driveclue.com/research/acura/zdx
-2026-233,2026-05-14,Honda,Prologue,2024,2025,Brakes,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026233,https://driveclue.com/research/honda/prologue
+2026-233,2026-05-14,Acura,ZDX,2024,2024,Visual System,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026233,https://driveclue.com/research/acura/zdx
+2026-233,2026-05-14,Honda,Prologue,2024,2025,Visual System,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026233,https://driveclue.com/research/honda/prologue
 2026-234,2026-05-14,Hyundai,Elantra,2015,2016,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026234,https://driveclue.com/research/hyundai/elantra
 2026-235,2026-05-14,Hyundai,Elantra,2024,2026,High Voltage,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026235,https://driveclue.com/research/hyundai/elantra
 2026-238,2026-05-19,Hyundai,Santa Cruz,2025,2025,Other,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026238,https://driveclue.com/research/hyundai/santa-cruz
@@ -340,7 +337,6 @@ recall_number,date,make,model,first_year,last_year,system,compliance,transport_c
 2026-292,2026-06-12,Land Rover,Discovery,2021,2026,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026292,https://driveclue.com/research/land-rover/discovery
 2026-292,2026-06-12,Land Rover,Range Rover,2022,2026,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026292,https://driveclue.com/research/land-rover/range-rover
 2026-302,2026-06-18,Cadillac,Vistiq,2026,2026,Seats And Restraints,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026302,https://driveclue.com/research/cadillac/vistiq
-2026-304,2026-06-19,BMW,2 Series,2026,2026,Lights And Instruments,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026304,https://driveclue.com/research/bmw/2-series
 2026-307,2026-06-23,Chevrolet,Express,2025,2026,Steering,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026307,https://driveclue.com/research/chevrolet/express
 2026-307,2026-06-23,GMC,Savana,2025,2026,Steering,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026307,https://driveclue.com/research/gmc/savana
 2026-308,2026-06-24,Hyundai,Tucson,2025,2026,Lights And Instruments,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026308,https://driveclue.com/research/hyundai/tucson
@@ -425,7 +421,6 @@ recall_number,date,make,model,first_year,last_year,system,compliance,transport_c
 2026-391,2026-08-13,BMW,8 Series,2022,2024,Powertrain,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026391,https://driveclue.com/research/bmw/8-series
 2026-392,2026-08-13,Dodge,Durango,2021,2023,Structure,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026392,https://driveclue.com/research/dodge/durango
 2026-393,2026-08-13,Jeep,Grand Cherokee,2026,2026,Visual System,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026393,https://driveclue.com/research/jeep/grand-cherokee
-2026-394,2026-08-13,GMC,Sierra HD,2024,2024,Tires,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026394,https://driveclue.com/research/gmc/sierra-hd
 2026-396,2026-08-13,Chrysler,Grand Caravan,2026,2026,Visual System,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026396,https://driveclue.com/research/chrysler/grand-caravan
 2026-396,2026-08-13,Chrysler,Pacifica,2026,2027,Visual System,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026396,https://driveclue.com/research/chrysler/pacifica
 2026-396,2026-08-13,Dodge,Charger,2026,2027,Visual System,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026396,https://driveclue.com/research/dodge/charger
@@ -562,3 +557,9 @@ recall_number,date,make,model,first_year,last_year,system,compliance,transport_c
 2026-556,2026-11-12,Toyota,Sequoia,2005,2007,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026556,https://driveclue.com/research/toyota/sequoia
 2026-556,2026-11-12,Toyota,Tundra,2005,2006,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026556,https://driveclue.com/research/toyota/tundra
 2026-558,2026-11-12,Toyota,Tundra,2022,2026,Engine,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026558,https://driveclue.com/research/toyota/tundra
+2026-564,2026-11-19,Jeep,Wrangler,2027,2027,Lights And Instruments,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026564,https://driveclue.com/research/jeep/wrangler
+2026-565,2026-11-19,Dodge,Durango,2026,2026,Engine,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026565,https://driveclue.com/research/dodge/durango
+2026-572,2026-11-19,Porsche,911,2025,2026,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026572,https://driveclue.com/research/porsche/911
+2026-572,2026-11-19,Porsche,Panamera,2024,2026,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026572,https://driveclue.com/research/porsche/panamera
+2026-585,2026-11-24,Ford,Bronco Sport,2021,2024,Engine,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026585,https://driveclue.com/research/ford/bronco-sport
+2026-585,2026-11-24,Ford,Escape,2020,2022,Engine,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026585,https://driveclue.com/research/ford/escape

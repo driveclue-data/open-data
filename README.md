@@ -4,14 +4,14 @@
 
 Free datasets on used car reliability, car recalls, owner complaints and UK MOT results, from [DriveClue](https://driveclue.com). They hold the numbers behind DriveClue's reports, built from public government records (NHTSA, Transport Canada, the U.S. EPA and DVSA). Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-This repository is a snapshot taken 2026-12-07. The live files, updated as the agencies add records, are at https://driveclue.com/data.
+This repository is a snapshot taken 2026-12-08. The live files, updated as the agencies add records, are at https://driveclue.com/data.
 
 | Dataset | Files | Rows |
 | --- | --- | --- |
-| [Used car reliability by model year: complaints, recalls and Lemon Scores](#used-car-reliability) | [used-car-reliability.csv](data/used-car-reliability.csv) | 7,715 |
-| [At what mileage car problems start: owner-reported mileage by model year and problem area](#car-problem-mileage) | [car-problem-mileage.csv](data/car-problem-mileage.csv) | 3,088 |
-| [Car complaints by U.S. state: NHTSA owner complaints by state, model and problem area](#car-complaints-by-state) | [car-complaints-by-state-and-model.csv](data/car-complaints-by-state-and-model.csv)<br>[car-complaints-by-state-and-area.csv](data/car-complaints-by-state-and-area.csv) | 18,692<br>1,286 |
-| [Car recalls of 2026: every NHTSA and Transport Canada recall, by model](#car-recalls-2026) | [car-recalls-2026.csv](data/car-recalls-2026.csv)<br>[car-recalls-2026-by-model.csv](data/car-recalls-2026-by-model.csv)<br>[canada-recalls-2026.csv](data/canada-recalls-2026.csv) | 309<br>668<br>563 |
+| [Used car reliability by model year: complaints, recalls and Lemon Scores](#used-car-reliability) | [used-car-reliability.csv](data/used-car-reliability.csv) | 7,296 |
+| [At what mileage car problems start: owner-reported mileage by model year and problem area](#car-problem-mileage) | [car-problem-mileage.csv](data/car-problem-mileage.csv) | 3,101 |
+| [Car complaints by U.S. state: NHTSA owner complaints by state, model and problem area](#car-complaints-by-state) | [car-complaints-by-state-and-model.csv](data/car-complaints-by-state-and-model.csv)<br>[car-complaints-by-state-and-area.csv](data/car-complaints-by-state-and-area.csv) | 19,193<br>1,286 |
+| [Car recalls of 2026: every NHTSA and Transport Canada recall, by model](#car-recalls-2026) | [car-recalls-2026.csv](data/car-recalls-2026.csv)<br>[car-recalls-2026-by-model.csv](data/car-recalls-2026-by-model.csv)<br>[canada-recalls-2026.csv](data/canada-recalls-2026.csv) | 312<br>680<br>564 |
 | [UK MOT failure rates by make, model and year first used (2025)](#uk-mot-failure-rates) | [uk-mot-2025-failure-rates.csv](data/uk-mot-2025-failure-rates.csv) | 4,225 |
 
 <a id="used-car-reliability"></a>
@@ -27,7 +27,7 @@ Report built from it: [Lemon Score: how used cars are scored](https://driveclue.
 
 #### [used-car-reliability.csv](data/used-car-reliability.csv)
 
-One row per model year with a Lemon Score or NHTSA complaint data. 7,715 rows.
+One row per model year with a Lemon Score or NHTSA complaint data. 7,296 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ Report built from it: [At what mileage do car problems start?](https://driveclue
 
 #### [car-problem-mileage.csv](data/car-problem-mileage.csv)
 
-One row per model year and problem area, up to six areas per model year. 3,088 rows.
+One row per model year and problem area, up to six areas per model year. 3,101 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -149,7 +149,7 @@ Report built from it: [Car complaints by state](https://driveclue.com/lemon-scor
 
 #### [car-complaints-by-state-and-model.csv](data/car-complaints-by-state-and-model.csv)
 
-One row per state and model with at least one complaint. 18,692 rows.
+One row per state and model with at least one complaint. 19,193 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -209,7 +209,7 @@ Report built from it: [The most-recalled cars of 2026](https://driveclue.com/lem
 
 #### [car-recalls-2026.csv](data/car-recalls-2026.csv)
 
-One row per NHTSA recall filed in 2026 that names a car DriveClue tracks. 309 rows.
+One row per NHTSA recall filed in 2026 that names a car DriveClue tracks. 312 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -228,7 +228,7 @@ One row per NHTSA recall filed in 2026 that names a car DriveClue tracks. 309 ro
 
 #### [car-recalls-2026-by-model.csv](data/car-recalls-2026-by-model.csv)
 
-One row per NHTSA recall and model it names. 668 rows.
+One row per NHTSA recall and model it names. 680 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -244,7 +244,7 @@ One row per NHTSA recall and model it names. 668 rows.
 
 #### [canada-recalls-2026.csv](data/canada-recalls-2026.csv)
 
-One row per Transport Canada recall dated 2026 and model it names. 563 rows.
+One row per Transport Canada recall dated 2026 and model it names. 564 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |

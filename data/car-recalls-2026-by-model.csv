@@ -18,6 +18,7 @@ campaign,filed,make,model,first_year,last_year,serious,park_it,page_url
 26V019000,2026-01-17,Genesis,GV80,2025,2026,false,false,https://driveclue.com/research/genesis/gv80
 26V023000,2026-01-21,Nissan,Altima,2025,2025,false,false,https://driveclue.com/research/nissan/altima
 26V023000,2026-01-21,Nissan,Frontier,2025,2026,false,false,https://driveclue.com/research/nissan/frontier
+26V023000,2026-01-21,Nissan,Kicks MPV,2026,2026,false,false,https://driveclue.com/research/nissan/kicks-mpv
 26V023000,2026-01-21,Nissan,Sentra,2025,2025,false,false,https://driveclue.com/research/nissan/sentra
 26V024000,2026-01-21,Ford,Explorer,2026,2026,false,false,https://driveclue.com/research/ford/explorer
 26V028000,2026-01-22,Volkswagen,ID.4,2023,2024,false,false,https://driveclue.com/research/volkswagen/id-4
@@ -40,6 +41,7 @@ campaign,filed,make,model,first_year,last_year,serious,park_it,page_url
 26V047000,2026-01-27,Hyundai,Sonata,2026,2026,false,false,https://driveclue.com/research/hyundai/sonata
 26V047000,2026-01-27,Hyundai,Tucson,2025,2026,false,false,https://driveclue.com/research/hyundai/tucson
 26V049000,2026-01-28,Toyota,Prius,2023,2026,false,false,https://driveclue.com/research/toyota/prius
+26V049000,2026-01-28,Toyota,Prius Prime (PHEV),2023,2024,false,false,https://driveclue.com/research/toyota/prius-prime-phev
 26V051000,2026-01-29,Jeep,Grand Cherokee,2022,2023,false,false,https://driveclue.com/research/jeep/grand-cherokee
 26V051000,2026-01-29,Jeep,Grand Cherokee L,2021,2023,false,false,https://driveclue.com/research/jeep/grand-cherokee-l
 26V054000,2026-01-30,Acura,Integra,2024,2024,false,false,https://driveclue.com/research/acura/integra
@@ -160,8 +162,10 @@ campaign,filed,make,model,first_year,last_year,serious,park_it,page_url
 26V135000,2026-03-07,Kia,K4,2026,2026,false,false,https://driveclue.com/research/kia/k4
 26V135000,2026-03-07,Kia,Telluride,2027,2027,false,false,https://driveclue.com/research/kia/telluride
 26V136000,2026-03-11,Volvo,EX30,2025,2026,false,false,https://driveclue.com/research/volvo/ex30
+26V136000,2026-03-11,Volvo,EX30 CC,2026,2026,false,false,https://driveclue.com/research/volvo/ex30-cc
 26V138000,2026-03-11,Volkswagen,Jetta,2025,2026,false,false,https://driveclue.com/research/volkswagen/jetta
 26V141000,2026-03-12,Jeep,Wagoneer S,2024,2026,false,false,https://driveclue.com/research/jeep/wagoneer-s
+26V145000,2026-03-13,Nissan,Kicks MPV,2026,2026,false,false,https://driveclue.com/research/nissan/kicks-mpv
 26V145000,2026-03-13,Nissan,Sentra,2026,2026,false,false,https://driveclue.com/research/nissan/sentra
 26V157000,2026-03-17,Ford,Maverick,2025,2026,false,false,https://driveclue.com/research/ford/maverick
 26V158000,2026-03-17,Ford,F-250,2021,2022,true,false,https://driveclue.com/research/ford/f-250
@@ -328,6 +332,7 @@ campaign,filed,make,model,first_year,last_year,serious,park_it,page_url
 26V329000,2026-05-21,Cadillac,Escalade,2015,2015,true,false,https://driveclue.com/research/cadillac/escalade
 26V329000,2026-05-21,Cadillac,SRX,2015,2016,true,false,https://driveclue.com/research/cadillac/srx
 26V329000,2026-05-21,Cadillac,XTS,2015,2015,true,false,https://driveclue.com/research/cadillac/xts
+26V331000,2026-05-22,Nissan,Kicks MPV,2025,2026,false,false,https://driveclue.com/research/nissan/kicks-mpv
 26V332000,2026-05-22,Acura,MDX,2017,2026,true,false,https://driveclue.com/research/acura/mdx
 26V332000,2026-05-22,Acura,RDX,2019,2024,true,false,https://driveclue.com/research/acura/rdx
 26V332000,2026-05-22,Acura,TLX,2018,2023,true,false,https://driveclue.com/research/acura/tlx
@@ -571,6 +576,9 @@ campaign,filed,make,model,first_year,last_year,serious,park_it,page_url
 26V612000,2026-09-24,Cadillac,Optiq,2025,2027,false,false,https://driveclue.com/research/cadillac/optiq
 26V613000,2026-09-24,Land Rover,Range Rover Sport,2024,2027,false,false,https://driveclue.com/research/land-rover/range-rover-sport
 26V615000,2026-09-24,Land Rover,Defender,2024,2024,false,false,https://driveclue.com/research/land-rover/defender
+26V621000,2026-09-29,Ram,ProMaster 1500,2022,2025,true,false,https://driveclue.com/research/ram/promaster-1500
+26V621000,2026-09-29,Ram,ProMaster 2500,2022,2025,true,false,https://driveclue.com/research/ram/promaster-2500
+26V621000,2026-09-29,Ram,ProMaster 3500,2022,2025,true,false,https://driveclue.com/research/ram/promaster-3500
 26V622000,2026-09-29,Ram,1500,2026,2026,true,false,https://driveclue.com/research/ram/1500
 26V623000,2026-09-29,Ram,1500,2026,2026,false,false,https://driveclue.com/research/ram/1500
 26V625000,2026-09-29,Rivian,R2,2027,2027,false,false,https://driveclue.com/research/rivian/r2
@@ -582,12 +590,13 @@ campaign,filed,make,model,first_year,last_year,serious,park_it,page_url
 26V653000,2026-10-06,Ford,F-350,2026,2026,false,false,https://driveclue.com/research/ford/f-350
 26V653000,2026-10-06,Ford,F-450,2025,2026,false,false,https://driveclue.com/research/ford/f-450
 26V655000,2026-10-06,Ford,F-150,2025,2027,false,false,https://driveclue.com/research/ford/f-150
-26V659000,2026-10-07,Toyota,RAV4,2026,2026,false,false,https://driveclue.com/research/toyota/rav4
+26V659000,2026-10-07,Toyota,RAV4 Prime (PHEV),2026,2026,false,false,https://driveclue.com/research/toyota/rav4-prime-phev
 26V663000,2026-10-08,Honda,Accord,2023,2026,false,false,https://driveclue.com/research/honda/accord
 26V663000,2026-10-08,Honda,CR-V,2023,2026,false,false,https://driveclue.com/research/honda/cr-v
 26V664000,2026-10-09,Genesis,G80,2017,2020,false,false,https://driveclue.com/research/genesis/g80
 26V664000,2026-10-09,Hyundai,Genesis,2015,2016,false,false,https://driveclue.com/research/hyundai/genesis
 26V671000,2026-10-09,Volvo,EX30,2025,2026,false,false,https://driveclue.com/research/volvo/ex30
+26V671000,2026-10-09,Volvo,EX30 CC,2026,2026,false,false,https://driveclue.com/research/volvo/ex30-cc
 26V673000,2026-10-14,Toyota,Land Cruiser,2024,2026,true,false,https://driveclue.com/research/toyota/land-cruiser
 26V678000,2026-10-15,Land Rover,Range Rover,2022,2026,false,false,https://driveclue.com/research/land-rover/range-rover
 26V682000,2026-10-16,Porsche,911,2024,2024,true,true,https://driveclue.com/research/porsche/911
@@ -656,6 +665,9 @@ campaign,filed,make,model,first_year,last_year,serious,park_it,page_url
 26V765000,2026-11-19,Honda,CR-V,2012,2013,true,false,https://driveclue.com/research/honda/cr-v
 26V766000,2026-11-20,Genesis,GV80,2026,2026,false,false,https://driveclue.com/research/genesis/gv80
 26V772000,2026-11-24,Jeep,Compass,2023,2027,false,false,https://driveclue.com/research/jeep/compass
+26V773000,2026-11-24,Ram,ProMaster 1500,2023,2025,false,false,https://driveclue.com/research/ram/promaster-1500
+26V773000,2026-11-24,Ram,ProMaster 2500,2023,2025,false,false,https://driveclue.com/research/ram/promaster-2500
+26V773000,2026-11-24,Ram,ProMaster 3500,2023,2025,false,false,https://driveclue.com/research/ram/promaster-3500
 26V774000,2026-11-24,Ford,Explorer,2026,2027,false,false,https://driveclue.com/research/ford/explorer
 26V776000,2026-11-24,Ford,Bronco Sport,2025,2026,true,false,https://driveclue.com/research/ford/bronco-sport
 26V776000,2026-11-24,Ford,Escape,2025,2026,true,false,https://driveclue.com/research/ford/escape

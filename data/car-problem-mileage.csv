@@ -46,7 +46,7 @@ BMW,328i,2014,electrical system,22,87000,90000,126000,140013,144841,202777,83,ht
 BMW,328i,2015,engine,24,82000,100000,110000,131966,160934,177028,48,https://driveclue.com/research/bmw/328i
 BMW,328i,2015,electrical system,21,68000,100000,110000,109435,160934,177028,48,https://driveclue.com/research/bmw/328i
 BMW,335i,2011,engine,30,39000,81000,130000,62764,130357,209215,66,https://driveclue.com/research/bmw/335i
-BMW,5 Series,2011,tires,26,1400,3200,7320,2253,5150,11780,60,https://driveclue.com/research/bmw/5-series
+BMW,5 Series,2011,tires,27,1400,3500,8000,2253,5633,12875,63,https://driveclue.com/research/bmw/5-series
 BMW,528i,2010,engine,20,100000,132553,160000,160934,213323,257495,42,https://driveclue.com/research/bmw/528i
 BMW,528i,2011,engine,37,89000,103580,148582,143232,166696,239120,67,https://driveclue.com/research/bmw/528i
 BMW,528i,2012,engine,31,66000,109000,128856,106217,175418,207374,61,https://driveclue.com/research/bmw/528i
@@ -111,6 +111,7 @@ Cadillac,ATS,2013,engine,41,3000,16500,52000,4828,26554,83686,120,https://drivec
 Cadillac,ATS,2013,transmission/powertrain,33,9300,86000,90000,14967,138404,144841,120,https://driveclue.com/research/cadillac/ats
 Cadillac,ATS,2013,electrical system,28,3920,52000,67000,6309,83686,107826,120,https://driveclue.com/research/cadillac/ats
 Cadillac,ATS,2013,steering,21,3500,16500,37000,5633,26554,59546,120,https://driveclue.com/research/cadillac/ats
+Cadillac,CTS,2011,transmission/powertrain,20,33000,55000,95796,53108,88514,154169,84,https://driveclue.com/research/cadillac/cts
 Cadillac,CTS,2014,transmission/powertrain,37,66500,78000,94000,107021,125529,151278,83,https://driveclue.com/research/cadillac/cts
 Cadillac,SRX,2010,exterior lights,172,56000,80400,100000,90123,129391,160934,355,https://driveclue.com/research/cadillac/srx
 Cadillac,SRX,2010,electrical system,51,30000,65000,100000,48280,104607,160934,355,https://driveclue.com/research/cadillac/srx
@@ -131,7 +132,7 @@ Cadillac,SRX,2013,exterior lights,117,55000,75000,89300,88514,120701,143714,236,
 Cadillac,SRX,2013,electrical system,35,30000,61000,78000,48280,98170,125529,236,https://driveclue.com/research/cadillac/srx
 Cadillac,SRX,2013,transmission/powertrain,23,29554,70000,82000,47563,112654,131966,236,https://driveclue.com/research/cadillac/srx
 Cadillac,SRX,2013,speed control,20,4500,10000,41000,7242,16093,65983,236,https://driveclue.com/research/cadillac/srx
-Cadillac,SRX,2014,exterior lights,143,41500,61000,85560,66788,98170,137695,223,https://driveclue.com/research/cadillac/srx
+Cadillac,SRX,2014,exterior lights,143,43000,61000,85560,69202,98170,137695,223,https://driveclue.com/research/cadillac/srx
 Cadillac,SRX,2014,electrical system,25,45000,69000,73000,72420,111045,117482,223,https://driveclue.com/research/cadillac/srx
 Cadillac,SRX,2015,exterior lights,169,42503,53000,67000,68402,85295,107826,246,https://driveclue.com/research/cadillac/srx
 Cadillac,SRX,2015,electrical system,23,32650,49089,68000,52545,79001,109435,246,https://driveclue.com/research/cadillac/srx
@@ -159,7 +160,12 @@ Chevrolet,Camaro,2015,engine,20,30000,49000,80000,48280,78858,128748,141,https:/
 Chevrolet,Camaro,2016,transmission/powertrain,30,7300,21000,59000,11748,33796,94951,79,https://driveclue.com/research/chevrolet/camaro
 Chevrolet,Camaro,2017,steering,29,17300,41000,71000,27842,65983,114263,94,https://driveclue.com/research/chevrolet/camaro
 Chevrolet,Camaro,2017,transmission/powertrain,25,19500,20000,50000,31382,32187,80467,94,https://driveclue.com/research/chevrolet/camaro
-Chevrolet,Captiva Sport,2012,electrical system,32,49150,73000,99000,79099,117482,159325,56,https://driveclue.com/research/chevrolet/captiva-sport
+Chevrolet,Captiva Sport,2012,electrical system,67,48000,60000,90000,77249,96561,144841,109,https://driveclue.com/research/chevrolet/captiva-sport
+Chevrolet,Captiva Sport,2012,engine,27,65000,90000,102000,104607,144841,164153,109,https://driveclue.com/research/chevrolet/captiva-sport
+Chevrolet,Captiva Sport,2013,engine,41,80000,90000,104000,128748,144841,167372,82,https://driveclue.com/research/chevrolet/captiva-sport
+Chevrolet,Captiva Sport,2013,electrical system,24,55000,76000,99800,88514,122310,160613,82,https://driveclue.com/research/chevrolet/captiva-sport
+Chevrolet,Captiva Sport,2014,electrical system,49,46000,72123,102500,74030,116071,164958,104,https://driveclue.com/research/chevrolet/captiva-sport
+Chevrolet,Captiva Sport,2014,engine,22,67000,102000,117000,107826,164153,188293,104,https://driveclue.com/research/chevrolet/captiva-sport
 Chevrolet,Cobalt,2010,steering,212,41320,56970,77000,66498,91684,123919,460,https://driveclue.com/research/chevrolet/cobalt
 Chevrolet,Cobalt,2010,electrical system,101,37000,60000,98000,59546,96561,157716,460,https://driveclue.com/research/chevrolet/cobalt
 Chevrolet,Cobalt,2010,fuel system,81,88000,107000,130000,141622,172200,209215,460,https://driveclue.com/research/chevrolet/cobalt
@@ -258,7 +264,7 @@ Chevrolet,Equinox,2016,wipers/visibility,49,65000,84306,103000,104607,135677,165
 Chevrolet,Equinox,2017,engine,50,69000,90000,113000,111045,144841,181856,91,https://driveclue.com/research/chevrolet/equinox
 Chevrolet,Equinox,2018,brakes,43,62000,75000,120000,99779,120701,193121,184,https://driveclue.com/research/chevrolet/equinox
 Chevrolet,Equinox,2018,engine,42,43000,107000,150000,69202,172200,241402,184,https://driveclue.com/research/chevrolet/equinox
-Chevrolet,Equinox,2018,transmission/powertrain,27,42000,92000,117000,67592,148060,188293,184,https://driveclue.com/research/chevrolet/equinox
+Chevrolet,Equinox,2018,transmission/powertrain,27,42000,101000,117000,67592,162544,188293,184,https://driveclue.com/research/chevrolet/equinox
 Chevrolet,Equinox,2018,electrical system,27,40000,75000,155000,64374,120701,249448,184,https://driveclue.com/research/chevrolet/equinox
 Chevrolet,Equinox,2019,engine,56,8507,70000,90000,13691,112654,144841,121,https://driveclue.com/research/chevrolet/equinox
 Chevrolet,Equinox,2020,engine,27,38451,74400,103000,61881,119735,165762,81,https://driveclue.com/research/chevrolet/equinox
@@ -287,7 +293,7 @@ Chevrolet,Impala,2011,electrical system,58,53723,77000,115000,86459,123919,18507
 Chevrolet,Impala,2011,transmission/powertrain,56,49872,75500,91000,80261,121505,146450,382,https://driveclue.com/research/chevrolet/impala
 Chevrolet,Impala,2011,seats,35,2000,10000,28855,3219,16093,46438,382,https://driveclue.com/research/chevrolet/impala
 Chevrolet,Impala,2012,stability control,49,49000,72000,95312,78858,115873,153390,201,https://driveclue.com/research/chevrolet/impala
-Chevrolet,Impala,2012,steering,44,35118,80000,120000,56517,128748,193121,201,https://driveclue.com/research/chevrolet/impala
+Chevrolet,Impala,2012,steering,44,37000,80000,120000,59546,128748,193121,201,https://driveclue.com/research/chevrolet/impala
 Chevrolet,Impala,2012,electrical system,39,41039,66000,80000,66046,106217,128748,201,https://driveclue.com/research/chevrolet/impala
 Chevrolet,Impala,2012,engine,36,20624,55000,90000,33191,88514,144841,201,https://driveclue.com/research/chevrolet/impala
 Chevrolet,Impala,2012,brakes,28,35000,51564,86800,56327,82984,139691,201,https://driveclue.com/research/chevrolet/impala
@@ -377,17 +383,17 @@ Chevrolet,Silverado,2013,body structure,61,40000,65000,99200,64374,104607,159647
 Chevrolet,Silverado,2013,air bags,57,39000,60315,128400,62764,97068,206640,278,https://driveclue.com/research/chevrolet/silverado
 Chevrolet,Silverado,2013,engine,33,56000,90000,133000,90123,144841,214043,278,https://driveclue.com/research/chevrolet/silverado
 Chevrolet,Silverado,2013,steering,22,9744,33000,90000,15681,53108,144841,278,https://driveclue.com/research/chevrolet/silverado
-Chevrolet,Silverado,2014,steering,320,45000,77000,111000,72420,123919,178637,1138,https://driveclue.com/research/chevrolet/silverado
-Chevrolet,Silverado,2014,electrical system,256,42000,69700,97000,67592,112171,156106,1138,https://driveclue.com/research/chevrolet/silverado
-Chevrolet,Silverado,2014,brakes,212,53300,74000,99000,85778,119091,159325,1138,https://driveclue.com/research/chevrolet/silverado
-Chevrolet,Silverado,2014,engine,158,36000,65000,91362,57936,104607,147033,1138,https://driveclue.com/research/chevrolet/silverado
-Chevrolet,Silverado,2014,stability control,146,43300,70000,89000,69685,112654,143232,1138,https://driveclue.com/research/chevrolet/silverado
-Chevrolet,Silverado,2014,transmission/powertrain,138,13400,80000,130000,21565,128748,209215,1138,https://driveclue.com/research/chevrolet/silverado
+Chevrolet,Silverado,2014,steering,320,45000,77000,111000,72420,123919,178637,1139,https://driveclue.com/research/chevrolet/silverado
+Chevrolet,Silverado,2014,electrical system,257,42220,70000,98500,67947,112654,158520,1139,https://driveclue.com/research/chevrolet/silverado
+Chevrolet,Silverado,2014,brakes,212,53300,74000,99000,85778,119091,159325,1139,https://driveclue.com/research/chevrolet/silverado
+Chevrolet,Silverado,2014,engine,158,36000,65000,91362,57936,104607,147033,1139,https://driveclue.com/research/chevrolet/silverado
+Chevrolet,Silverado,2014,stability control,146,43300,70000,89000,69685,112654,143232,1139,https://driveclue.com/research/chevrolet/silverado
+Chevrolet,Silverado,2014,transmission/powertrain,138,13400,80000,130000,21565,128748,209215,1139,https://driveclue.com/research/chevrolet/silverado
 Chevrolet,Silverado,2015,brakes,296,41000,60000,87000,65983,96561,140013,862,https://driveclue.com/research/chevrolet/silverado
 Chevrolet,Silverado,2015,electrical system,144,23000,53000,120000,37015,85295,193121,862,https://driveclue.com/research/chevrolet/silverado
 Chevrolet,Silverado,2015,steering,123,39400,63000,110000,63408,101389,177028,862,https://driveclue.com/research/chevrolet/silverado
 Chevrolet,Silverado,2015,engine,95,50000,75000,115000,80467,120701,185075,862,https://driveclue.com/research/chevrolet/silverado
-Chevrolet,Silverado,2015,transmission/powertrain,83,17000,64000,112000,27359,102998,180247,862,https://driveclue.com/research/chevrolet/silverado
+Chevrolet,Silverado,2015,transmission/powertrain,83,20000,64000,112000,32187,102998,180247,862,https://driveclue.com/research/chevrolet/silverado
 Chevrolet,Silverado,2015,wipers/visibility,41,51000,72300,88430,82077,116356,142314,862,https://driveclue.com/research/chevrolet/silverado
 Chevrolet,Silverado,2016,brakes,191,37416,50000,75000,60215,80467,120701,579,https://driveclue.com/research/chevrolet/silverado
 Chevrolet,Silverado,2016,steering,124,25000,46000,82000,40234,74030,131966,579,https://driveclue.com/research/chevrolet/silverado
@@ -500,9 +506,9 @@ Chevrolet,Traverse,2015,steering,22,50000,64000,74500,80467,102998,119896,138,ht
 Chevrolet,Traverse,2015,stability control,21,45000,67000,74000,72420,107826,119091,138,https://driveclue.com/research/chevrolet/traverse
 Chevrolet,Traverse,2016,engine,20,38000,59500,130000,61155,95756,209215,87,https://driveclue.com/research/chevrolet/traverse
 Chevrolet,Traverse,2017,air bags,21,32980,40000,55000,53076,64374,88514,65,https://driveclue.com/research/chevrolet/traverse
-Chevrolet,Traverse,2018,transmission/powertrain,76,27000,52000,81000,43452,83686,130357,181,https://driveclue.com/research/chevrolet/traverse
-Chevrolet,Traverse,2018,engine,52,37109,63000,93000,59721,101389,149669,181,https://driveclue.com/research/chevrolet/traverse
-Chevrolet,Traverse,2018,electrical system,33,17000,36986,52000,27359,59523,83686,181,https://driveclue.com/research/chevrolet/traverse
+Chevrolet,Traverse,2018,transmission/powertrain,77,28000,52000,81000,45062,83686,130357,182,https://driveclue.com/research/chevrolet/traverse
+Chevrolet,Traverse,2018,engine,52,37109,63000,93000,59721,101389,149669,182,https://driveclue.com/research/chevrolet/traverse
+Chevrolet,Traverse,2018,electrical system,33,17000,36986,52000,27359,59523,83686,182,https://driveclue.com/research/chevrolet/traverse
 Chevrolet,Traverse,2019,transmission/powertrain,43,43550,65000,88000,70087,104607,141622,94,https://driveclue.com/research/chevrolet/traverse
 Chevrolet,Traverse,2019,engine,21,22000,55972,88000,35406,90078,141622,94,https://driveclue.com/research/chevrolet/traverse
 Chevrolet,Traverse,2019,electrical system,20,43000,50000,80000,69202,80467,128748,94,https://driveclue.com/research/chevrolet/traverse
@@ -519,10 +525,10 @@ Chevrolet,Volt,2013,transmission/powertrain,20,21000,44165,66781,33796,71077,107
 Chevrolet,Volt,2013,seats,20,60000,68000,86000,96561,109435,138404,209,https://driveclue.com/research/chevrolet/volt
 Chevrolet,Volt,2016,electrical system,27,45558,89800,98500,73318,144519,158520,59,https://driveclue.com/research/chevrolet/volt
 Chevrolet,Volt,2016,transmission/powertrain,22,34000,45000,63500,54718,72420,102193,59,https://driveclue.com/research/chevrolet/volt
-Chevrolet,Volt,2017,electrical system,103,30800,50000,87000,49568,80467,140013,249,https://driveclue.com/research/chevrolet/volt
-Chevrolet,Volt,2017,transmission/powertrain,91,27000,44000,78000,43452,70811,125529,249,https://driveclue.com/research/chevrolet/volt
-Chevrolet,Volt,2017,engine,43,29965,71000,111722,48224,114263,179799,249,https://driveclue.com/research/chevrolet/volt
-Chevrolet,Volt,2017,fuel system,34,17850,40350,50000,28727,64937,80467,249,https://driveclue.com/research/chevrolet/volt
+Chevrolet,Volt,2017,electrical system,104,30800,53500,95000,49568,86100,152888,250,https://driveclue.com/research/chevrolet/volt
+Chevrolet,Volt,2017,transmission/powertrain,91,27000,44000,78000,43452,70811,125529,250,https://driveclue.com/research/chevrolet/volt
+Chevrolet,Volt,2017,engine,43,29965,71000,111722,48224,114263,179799,250,https://driveclue.com/research/chevrolet/volt
+Chevrolet,Volt,2017,fuel system,34,17850,40350,50000,28727,64937,80467,250,https://driveclue.com/research/chevrolet/volt
 Chevrolet,Volt,2018,transmission/powertrain,20,11000,24000,28995,17703,38624,46663,48,https://driveclue.com/research/chevrolet/volt
 Chrysler,200,2011,engine,117,10400,39164,108000,16737,63028,173809,267,https://driveclue.com/research/chrysler/200
 Chrysler,200,2011,electrical system,51,33100,64000,96000,53269,102998,154497,267,https://driveclue.com/research/chrysler/200
@@ -701,9 +707,9 @@ Dodge,Dart,2015,engine,112,33000,60000,115000,53108,96561,185075,358,https://dri
 Dodge,Dart,2015,electrical system,79,43000,74400,115378,69202,119735,185683,358,https://driveclue.com/research/dodge/dart
 Dodge,Dart,2015,brakes,51,39750,59386,74400,63971,95573,119735,358,https://driveclue.com/research/dodge/dart
 Dodge,Dart,2015,steering,25,20008,60000,126952,32200,96561,204309,358,https://driveclue.com/research/dodge/dart
-Dodge,Dart,2016,transmission/powertrain,44,60000,86000,123938,96561,138404,199459,150,https://driveclue.com/research/dodge/dart
-Dodge,Dart,2016,engine,43,31400,44000,65000,50533,70811,104607,150,https://driveclue.com/research/dodge/dart
-Dodge,Dart,2016,electrical system,27,26000,65815,70000,41843,105919,112654,150,https://driveclue.com/research/dodge/dart
+Dodge,Dart,2016,transmission/powertrain,45,57000,86000,123938,91733,138404,199459,151,https://driveclue.com/research/dodge/dart
+Dodge,Dart,2016,engine,43,31400,44000,65000,50533,70811,104607,151,https://driveclue.com/research/dodge/dart
+Dodge,Dart,2016,electrical system,27,26000,65815,70000,41843,105919,112654,151,https://driveclue.com/research/dodge/dart
 Dodge,Durango,2011,electrical system,412,53000,73000,105000,85295,117482,168981,597,https://driveclue.com/research/dodge/durango
 Dodge,Durango,2011,engine,146,50000,73000,119000,80467,117482,191512,597,https://driveclue.com/research/dodge/durango
 Dodge,Durango,2011,fuel system,100,44430,60000,90000,71503,96561,144841,597,https://driveclue.com/research/dodge/durango
@@ -823,7 +829,7 @@ Dodge,Journey,2017,engine,27,35000,57300,74000,56327,92215,119091,104,https://dr
 Dodge,Journey,2017,electrical system,23,26800,57000,82000,43130,91733,131966,104,https://driveclue.com/research/dodge/journey
 Dodge,Journey,2018,electrical system,23,20000,45023,86000,32187,72457,138404,91,https://driveclue.com/research/dodge/journey
 Dodge,Nitro,2011,electrical system,40,55127,95000,118000,88718,152888,189903,88,https://driveclue.com/research/dodge/nitro
-Dodge,Ram,2010,transmission/powertrain,170,36250,65000,115000,58339,104607,185075,599,https://driveclue.com/research/dodge/ram
+Dodge,Ram,2010,transmission/powertrain,170,36250,65000,118000,58339,104607,189903,599,https://driveclue.com/research/dodge/ram
 Dodge,Ram,2010,steering,161,24980,48000,80000,40201,77249,128748,599,https://driveclue.com/research/dodge/ram
 Dodge,Ram,2010,electrical system,90,69500,105411,171338,111849,169643,275742,599,https://driveclue.com/research/dodge/ram
 Dodge,Ram,2010,engine,86,45000,85000,122000,72420,136794,196340,599,https://driveclue.com/research/dodge/ram
@@ -835,12 +841,12 @@ Dodge,Ram,2011,engine,163,58000,96000,134000,93342,154497,215652,751,https://dri
 Dodge,Ram,2011,fuel system,124,75000,100000,126000,120701,160934,202777,751,https://driveclue.com/research/dodge/ram
 Dodge,Ram,2011,transmission/powertrain,95,28900,64842,125000,46510,104353,201168,751,https://driveclue.com/research/dodge/ram
 Dodge,Ram,2011,suspension,91,16800,38000,87000,27037,61155,140013,751,https://driveclue.com/research/dodge/ram
-Dodge,Ram,2012,electrical system,204,56500,89000,138000,90928,143232,222089,828,https://driveclue.com/research/dodge/ram
-Dodge,Ram,2012,steering,163,19678,41000,76000,31669,65983,122310,828,https://driveclue.com/research/dodge/ram
-Dodge,Ram,2012,engine,162,66000,92000,127000,106217,148060,204387,828,https://driveclue.com/research/dodge/ram
-Dodge,Ram,2012,transmission/powertrain,110,31000,93000,140000,49890,149669,225308,828,https://driveclue.com/research/dodge/ram
-Dodge,Ram,2012,fuel system,97,72000,100300,145000,115873,161417,233355,828,https://driveclue.com/research/dodge/ram
-Dodge,Ram,2012,suspension,64,12000,32234,65891,19312,51876,106041,828,https://driveclue.com/research/dodge/ram
+Dodge,Ram,2012,electrical system,196,57730,90000,140000,92907,144841,225308,801,https://driveclue.com/research/dodge/ram
+Dodge,Ram,2012,engine,160,66000,92200,129000,106217,148382,207605,801,https://driveclue.com/research/dodge/ram
+Dodge,Ram,2012,steering,150,20000,41000,76000,32187,65983,122310,801,https://driveclue.com/research/dodge/ram
+Dodge,Ram,2012,transmission/powertrain,107,31100,94000,141000,50051,151278,226918,801,https://driveclue.com/research/dodge/ram
+Dodge,Ram,2012,fuel system,96,72000,100300,145000,115873,161417,233355,801,https://driveclue.com/research/dodge/ram
+Dodge,Ram,2012,air bags,63,42500,70000,104000,68397,112654,167372,801,https://driveclue.com/research/dodge/ram
 Fiat,500,2012,transmission/powertrain,132,31433,57560,106000,50587,92634,170590,284,https://driveclue.com/research/fiat/500
 Fiat,500,2012,electrical system,51,24781,45000,67466,39881,72420,108576,284,https://driveclue.com/research/fiat/500
 Fiat,500,2012,engine,41,11000,31433,67466,17703,50587,108576,284,https://driveclue.com/research/fiat/500
@@ -852,15 +858,15 @@ Fiat,500L,2014,engine,21,33000,55120,75000,53108,88707,120701,122,https://drivec
 Fiat,500X,2016,transmission/powertrain,36,32000,48000,79300,51499,77249,127621,101,https://driveclue.com/research/fiat/500x
 Fiat,500X,2016,engine,36,28000,40000,79300,45062,64374,127621,101,https://driveclue.com/research/fiat/500x
 Fiat,500X,2016,electrical system,32,31000,53000,78000,49890,85295,125529,101,https://driveclue.com/research/fiat/500x
-Ford,Bronco Sport,2021,electrical system,66,28660,41426,56000,46124,66669,90123,203,https://driveclue.com/research/ford/bronco-sport
-Ford,Bronco Sport,2021,transmission/powertrain,52,29000,57000,96000,46671,91733,154497,203,https://driveclue.com/research/ford/bronco-sport
-Ford,Bronco Sport,2021,engine,52,32468,52000,81421,52252,83686,131034,203,https://driveclue.com/research/ford/bronco-sport
-Ford,Bronco Sport,2021,brakes,34,3000,9202,30000,4828,14809,48280,203,https://driveclue.com/research/ford/bronco-sport
-Ford,Bronco Sport,2021,fuel system,21,25000,67830,83191,40234,109162,133883,203,https://driveclue.com/research/ford/bronco-sport
+Ford,Bronco Sport,2021,electrical system,66,28660,41426,56000,46124,66669,90123,211,https://driveclue.com/research/ford/bronco-sport
+Ford,Bronco Sport,2021,engine,60,36101,65800,84000,58099,105895,135185,211,https://driveclue.com/research/ford/bronco-sport
+Ford,Bronco Sport,2021,transmission/powertrain,52,29000,57000,96000,46671,91733,154497,211,https://driveclue.com/research/ford/bronco-sport
+Ford,Bronco Sport,2021,brakes,34,3000,9202,30000,4828,14809,48280,211,https://driveclue.com/research/ford/bronco-sport
+Ford,Bronco Sport,2021,fuel system,22,25000,67830,83191,40234,109162,133883,211,https://driveclue.com/research/ford/bronco-sport
 Ford,C-Max,2013,electrical system,51,26000,50000,89000,41843,80467,143232,154,https://driveclue.com/research/ford/c-max
 Ford,C-Max,2013,transmission/powertrain,33,73000,86000,111000,117482,138404,178637,154,https://driveclue.com/research/ford/c-max
 Ford,C-Max,2013,steering,31,49315,70000,95500,79365,112654,153692,154,https://driveclue.com/research/ford/c-max
-Ford,Ecosport,2018,engine,244,53000,68000,82954,85295,109435,133502,266,https://driveclue.com/research/ford/ecosport
+Ford,Ecosport,2018,engine,244,53000,68000,82954,85295,109435,133502,267,https://driveclue.com/research/ford/ecosport
 Ford,Ecosport,2019,engine,159,55000,68000,81000,88514,109435,130357,174,https://driveclue.com/research/ford/ecosport
 Ford,Ecosport,2020,engine,129,56000,70000,81000,90123,112654,130357,140,https://driveclue.com/research/ford/ecosport
 Ford,Ecosport,2021,engine,72,35000,56000,67000,56327,90123,107826,80,https://driveclue.com/research/ford/ecosport
@@ -944,34 +950,34 @@ Ford,Escape,2014,electrical system,124,53000,83500,107000,85295,134380,172200,13
 Ford,Escape,2014,steering,109,52000,70000,100000,83686,112654,160934,1356,https://driveclue.com/research/ford/escape
 Ford,Escape,2014,fuel system,84,59337,81000,100000,95494,130357,160934,1356,https://driveclue.com/research/ford/escape
 Ford,Escape,2014,body structure,51,30000,48000,82024,48280,77249,132005,1356,https://driveclue.com/research/ford/escape
-Ford,Escape,2015,transmission/powertrain,170,84000,104000,130000,135185,167372,209215,653,https://driveclue.com/research/ford/escape
-Ford,Escape,2015,engine,150,74000,106000,123000,119091,170590,197949,653,https://driveclue.com/research/ford/escape
-Ford,Escape,2015,backup camera,119,70624,90000,118000,113658,144841,189903,653,https://driveclue.com/research/ford/escape
-Ford,Escape,2015,electrical system,84,56000,78000,102500,90123,125529,164958,653,https://driveclue.com/research/ford/escape
-Ford,Escape,2015,steering,52,36000,63000,100000,57936,101389,160934,653,https://driveclue.com/research/ford/escape
-Ford,Escape,2015,fuel system,27,54000,70000,110000,86905,112654,177028,653,https://driveclue.com/research/ford/escape
-Ford,Escape,2016,transmission/powertrain,191,74959,93000,114000,120635,149669,183465,661,https://driveclue.com/research/ford/escape
-Ford,Escape,2016,backup camera,177,60000,86000,112000,96561,138404,180247,661,https://driveclue.com/research/ford/escape
-Ford,Escape,2016,engine,125,70000,96000,118000,112654,154497,189903,661,https://driveclue.com/research/ford/escape
-Ford,Escape,2016,steering,47,33000,74000,111396,53108,119091,179274,661,https://driveclue.com/research/ford/escape
-Ford,Escape,2016,fuel system,44,32825,70000,102000,52827,112654,164153,661,https://driveclue.com/research/ford/escape
-Ford,Escape,2016,electrical system,31,30000,73000,119000,48280,117482,191512,661,https://driveclue.com/research/ford/escape
-Ford,Escape,2017,engine,816,61000,81309,105000,98170,130854,168981,1159,https://driveclue.com/research/ford/escape
-Ford,Escape,2017,transmission/powertrain,156,63000,89000,113000,101389,143232,181856,1159,https://driveclue.com/research/ford/escape
-Ford,Escape,2017,electrical system,81,34000,65000,107000,54718,104607,172200,1159,https://driveclue.com/research/ford/escape
-Ford,Escape,2017,fuel system,34,70000,78000,110000,112654,125529,177028,1159,https://driveclue.com/research/ford/escape
-Ford,Escape,2017,wheels,34,35000,54135,74800,56327,87122,120379,1159,https://driveclue.com/research/ford/escape
-Ford,Escape,2017,body structure,31,26987,49000,67000,43431,78858,107826,1159,https://driveclue.com/research/ford/escape
+Ford,Escape,2015,transmission/powertrain,170,84000,104000,130000,135185,167372,209215,655,https://driveclue.com/research/ford/escape
+Ford,Escape,2015,engine,152,75282,107300,127071,121155,172683,204501,655,https://driveclue.com/research/ford/escape
+Ford,Escape,2015,backup camera,119,70624,90000,118000,113658,144841,189903,655,https://driveclue.com/research/ford/escape
+Ford,Escape,2015,electrical system,85,57000,80000,103000,91733,128748,165762,655,https://driveclue.com/research/ford/escape
+Ford,Escape,2015,steering,52,36000,63000,100000,57936,101389,160934,655,https://driveclue.com/research/ford/escape
+Ford,Escape,2015,fuel system,27,54000,70000,110000,86905,112654,177028,655,https://driveclue.com/research/ford/escape
+Ford,Escape,2016,transmission/powertrain,191,74959,93000,114000,120635,149669,183465,662,https://driveclue.com/research/ford/escape
+Ford,Escape,2016,backup camera,178,60000,85000,112000,96561,136794,180247,662,https://driveclue.com/research/ford/escape
+Ford,Escape,2016,engine,125,70000,96000,118000,112654,154497,189903,662,https://driveclue.com/research/ford/escape
+Ford,Escape,2016,steering,47,33000,74000,111396,53108,119091,179274,662,https://driveclue.com/research/ford/escape
+Ford,Escape,2016,fuel system,44,32825,70000,102000,52827,112654,164153,662,https://driveclue.com/research/ford/escape
+Ford,Escape,2016,electrical system,31,30000,73000,119000,48280,117482,191512,662,https://driveclue.com/research/ford/escape
+Ford,Escape,2017,engine,816,61000,81309,105000,98170,130854,168981,1160,https://driveclue.com/research/ford/escape
+Ford,Escape,2017,transmission/powertrain,157,63000,89000,113000,101389,143232,181856,1160,https://driveclue.com/research/ford/escape
+Ford,Escape,2017,electrical system,81,34000,65000,107000,54718,104607,172200,1160,https://driveclue.com/research/ford/escape
+Ford,Escape,2017,fuel system,34,70000,78000,110000,112654,125529,177028,1160,https://driveclue.com/research/ford/escape
+Ford,Escape,2017,wheels,34,35000,54135,74800,56327,87122,120379,1160,https://driveclue.com/research/ford/escape
+Ford,Escape,2017,body structure,31,26987,49000,67000,43431,78858,107826,1160,https://driveclue.com/research/ford/escape
 Ford,Escape,2018,engine,512,66088,88000,107000,106358,141622,172200,671,https://driveclue.com/research/ford/escape
 Ford,Escape,2018,transmission/powertrain,93,60000,80188,105169,96561,129050,169253,671,https://driveclue.com/research/ford/escape
 Ford,Escape,2019,engine,141,58000,75000,95800,93342,120701,154175,230,https://driveclue.com/research/ford/escape
 Ford,Escape,2019,transmission/powertrain,54,48000,72000,107000,77249,115873,172200,230,https://driveclue.com/research/ford/escape
-Ford,Escape,2020,body structure,179,33000,45000,61000,53108,72420,98170,455,https://driveclue.com/research/ford/escape
-Ford,Escape,2020,transmission/powertrain,76,31000,51000,75000,49890,82077,120701,455,https://driveclue.com/research/ford/escape
-Ford,Escape,2020,latches/locks,54,29000,46000,69527,46671,74030,111893,455,https://driveclue.com/research/ford/escape
-Ford,Escape,2020,engine,51,30416,72000,90000,48950,115873,144841,455,https://driveclue.com/research/ford/escape
-Ford,Escape,2020,fuel system,49,28000,51486,75000,45062,82859,120701,455,https://driveclue.com/research/ford/escape
-Ford,Escape,2020,electrical system,42,18600,53000,74880,29934,85295,120508,455,https://driveclue.com/research/ford/escape
+Ford,Escape,2020,body structure,179,33000,45000,61000,53108,72420,98170,457,https://driveclue.com/research/ford/escape
+Ford,Escape,2020,transmission/powertrain,76,31000,51000,75000,49890,82077,120701,457,https://driveclue.com/research/ford/escape
+Ford,Escape,2020,latches/locks,54,29000,46000,69527,46671,74030,111893,457,https://driveclue.com/research/ford/escape
+Ford,Escape,2020,engine,53,36000,74000,95000,57936,119091,152888,457,https://driveclue.com/research/ford/escape
+Ford,Escape,2020,fuel system,50,28000,52741,77500,45062,84878,124724,457,https://driveclue.com/research/ford/escape
+Ford,Escape,2020,electrical system,42,18600,53000,74880,29934,85295,120508,457,https://driveclue.com/research/ford/escape
 Ford,Escape,2021,body structure,26,22000,42000,50000,35406,67592,80467,104,https://driveclue.com/research/ford/escape
 Ford,Escape,2021,electrical system,21,12000,37600,51988,19312,60511,83667,104,https://driveclue.com/research/ford/escape
 Ford,Expedition,2012,transmission/powertrain,45,76024,111895,163000,122349,180078,262323,82,https://driveclue.com/research/ford/expedition
@@ -1019,12 +1025,12 @@ Ford,Explorer,2014,body structure,140,75000,110000,136146,120701,177028,219106,9
 Ford,Explorer,2014,electrical system,61,49000,100000,135839,78858,160934,218612,991,https://driveclue.com/research/ford/explorer
 Ford,Explorer,2014,transmission/powertrain,60,65000,91289,111000,104607,146915,178637,991,https://driveclue.com/research/ford/explorer
 Ford,Explorer,2014,fuel system,51,5550,30200,60000,8932,48602,96561,991,https://driveclue.com/research/ford/explorer
-Ford,Explorer,2015,steering,235,55000,85000,109000,88514,136794,175418,1130,https://driveclue.com/research/ford/explorer
-Ford,Explorer,2015,body structure,227,72000,98000,130000,115873,157716,209215,1130,https://driveclue.com/research/ford/explorer
-Ford,Explorer,2015,engine,213,30000,83000,126000,48280,133576,202777,1130,https://driveclue.com/research/ford/explorer
-Ford,Explorer,2015,backup camera,96,85000,100000,140000,136794,160934,225308,1130,https://driveclue.com/research/ford/explorer
-Ford,Explorer,2015,fuel system,66,7877,40000,75000,12677,64374,120701,1130,https://driveclue.com/research/ford/explorer
-Ford,Explorer,2015,transmission/powertrain,60,37500,64000,101250,60350,102998,162946,1130,https://driveclue.com/research/ford/explorer
+Ford,Explorer,2015,steering,235,55000,85000,109000,88514,136794,175418,1132,https://driveclue.com/research/ford/explorer
+Ford,Explorer,2015,body structure,227,72000,98000,130000,115873,157716,209215,1132,https://driveclue.com/research/ford/explorer
+Ford,Explorer,2015,engine,213,30000,83000,126000,48280,133576,202777,1132,https://driveclue.com/research/ford/explorer
+Ford,Explorer,2015,backup camera,98,82000,100000,132000,131966,160934,212433,1132,https://driveclue.com/research/ford/explorer
+Ford,Explorer,2015,fuel system,66,7877,40000,75000,12677,64374,120701,1132,https://driveclue.com/research/ford/explorer
+Ford,Explorer,2015,transmission/powertrain,60,37500,64000,101250,60350,102998,162946,1132,https://driveclue.com/research/ford/explorer
 Ford,Explorer,2016,steering,344,48000,70000,106558,77249,112654,171488,1498,https://driveclue.com/research/ford/explorer
 Ford,Explorer,2016,engine,343,21000,75000,105000,33796,120701,168981,1498,https://driveclue.com/research/ford/explorer
 Ford,Explorer,2016,body structure,291,60000,90000,115000,96561,144841,185075,1498,https://driveclue.com/research/ford/explorer
@@ -1082,24 +1088,24 @@ Ford,F-150,2015,engine,162,57000,90000,138000,91733,144841,222089,1093,https://d
 Ford,F-150,2015,body structure,116,15000,33000,59000,24140,53108,94951,1093,https://driveclue.com/research/ford/f-150
 Ford,F-150,2015,speed control,98,23500,51000,80000,37820,82077,128748,1093,https://driveclue.com/research/ford/f-150
 Ford,F-150,2015,electrical system,89,45000,66000,105000,72420,106217,168981,1093,https://driveclue.com/research/ford/f-150
-Ford,F-150,2016,brakes,257,14000,47000,81000,22531,75639,130357,1139,https://driveclue.com/research/ford/f-150
-Ford,F-150,2016,transmission/powertrain,244,80000,112000,148000,128748,180247,238183,1139,https://driveclue.com/research/ford/f-150
-Ford,F-150,2016,engine,181,48000,78900,119000,77249,126977,191512,1139,https://driveclue.com/research/ford/f-150
-Ford,F-150,2016,body structure,131,8000,24000,63000,12875,38624,101389,1139,https://driveclue.com/research/ford/f-150
-Ford,F-150,2016,electrical system,98,32000,46750,99800,51499,75237,160613,1139,https://driveclue.com/research/ford/f-150
-Ford,F-150,2016,wipers/visibility,89,35000,56000,90000,56327,90123,144841,1139,https://driveclue.com/research/ford/f-150
+Ford,F-150,2016,brakes,257,14000,47000,81000,22531,75639,130357,1140,https://driveclue.com/research/ford/f-150
+Ford,F-150,2016,transmission/powertrain,245,80000,112000,148000,128748,180247,238183,1140,https://driveclue.com/research/ford/f-150
+Ford,F-150,2016,engine,181,48000,78900,119000,77249,126977,191512,1140,https://driveclue.com/research/ford/f-150
+Ford,F-150,2016,body structure,131,8000,24000,63000,12875,38624,101389,1140,https://driveclue.com/research/ford/f-150
+Ford,F-150,2016,electrical system,98,32000,46750,100000,51499,75237,160934,1140,https://driveclue.com/research/ford/f-150
+Ford,F-150,2016,wipers/visibility,89,35000,56000,90000,56327,90123,144841,1140,https://driveclue.com/research/ford/f-150
 Ford,F-150,2017,engine,207,58000,75000,101000,93342,120701,162544,652,https://driveclue.com/research/ford/f-150
 Ford,F-150,2017,transmission/powertrain,183,72000,100000,130000,115873,160934,209215,652,https://driveclue.com/research/ford/f-150
 Ford,F-150,2017,body structure,67,13000,35000,80000,20921,56327,128748,652,https://driveclue.com/research/ford/f-150
 Ford,F-150,2017,brakes,57,24613,74862,115426,39611,120479,185760,652,https://driveclue.com/research/ford/f-150
 Ford,F-150,2017,electrical system,48,27000,56734,132000,43452,91305,212433,652,https://driveclue.com/research/ford/f-150
 Ford,F-150,2017,steering,30,30000,93926,118000,48280,151159,189903,652,https://driveclue.com/research/ford/f-150
-Ford,F-150,2018,transmission/powertrain,334,54000,83000,108000,86905,133576,173809,1022,https://driveclue.com/research/ford/f-150
-Ford,F-150,2018,engine,322,51214,70000,100000,82421,112654,160934,1022,https://driveclue.com/research/ford/f-150
-Ford,F-150,2018,body structure,111,5200,14102,38391,8369,22695,61784,1022,https://driveclue.com/research/ford/f-150
-Ford,F-150,2018,electrical system,69,28000,70000,132410,45062,112654,213093,1022,https://driveclue.com/research/ford/f-150
-Ford,F-150,2018,steering,55,11500,39000,120000,18507,62764,193121,1022,https://driveclue.com/research/ford/f-150
-Ford,F-150,2018,brakes,47,42854,75000,119000,68967,120701,191512,1022,https://driveclue.com/research/ford/f-150
+Ford,F-150,2018,transmission/powertrain,335,54000,83000,108000,86905,133576,173809,1023,https://driveclue.com/research/ford/f-150
+Ford,F-150,2018,engine,322,51214,70000,100000,82421,112654,160934,1023,https://driveclue.com/research/ford/f-150
+Ford,F-150,2018,body structure,111,5200,14102,38391,8369,22695,61784,1023,https://driveclue.com/research/ford/f-150
+Ford,F-150,2018,electrical system,69,28000,70000,132410,45062,112654,213093,1023,https://driveclue.com/research/ford/f-150
+Ford,F-150,2018,steering,55,11500,39000,120000,18507,62764,193121,1023,https://driveclue.com/research/ford/f-150
+Ford,F-150,2018,brakes,47,42854,75000,119000,68967,120701,191512,1023,https://driveclue.com/research/ford/f-150
 Ford,F-150,2019,transmission/powertrain,174,52150,78000,110000,83927,125529,177028,430,https://driveclue.com/research/ford/f-150
 Ford,F-150,2019,engine,170,50000,73500,105000,80467,118287,168981,430,https://driveclue.com/research/ford/f-150
 Ford,F-150,2019,electrical system,26,44000,59025,85000,70811,94992,136794,430,https://driveclue.com/research/ford/f-150
@@ -1259,7 +1265,7 @@ Ford,Focus,2016,steering,26,43720,97069,125000,70361,156217,201168,768,https://d
 Ford,Focus,2016,speed control,24,27000,51000,76000,43452,82077,122310,768,https://driveclue.com/research/ford/focus
 Ford,Focus,2017,transmission/powertrain,279,44397,70000,93000,71450,112654,149669,519,https://driveclue.com/research/ford/focus
 Ford,Focus,2017,engine,158,53000,75000,97221,85295,120701,156462,519,https://driveclue.com/research/ford/focus
-Ford,Focus,2017,fuel system,99,49000,64000,88989,78858,102998,143214,519,https://driveclue.com/research/ford/focus
+Ford,Focus,2017,fuel system,99,49100,64000,88989,79019,102998,143214,519,https://driveclue.com/research/ford/focus
 Ford,Focus,2018,transmission/powertrain,183,45000,68000,99000,72420,109435,159325,416,https://driveclue.com/research/ford/focus
 Ford,Focus,2018,engine,161,50374,65000,88000,81069,104607,141622,416,https://driveclue.com/research/ford/focus
 Ford,Focus,2018,fuel system,98,50374,68000,85000,81069,109435,136794,416,https://driveclue.com/research/ford/focus
@@ -1341,9 +1347,9 @@ Ford,Mustang,2015,brakes,29,22943,67000,81000,36923,107826,130357,257,https://dr
 Ford,Mustang,2015,transmission/powertrain,27,10000,50000,101000,16093,80467,162544,257,https://driveclue.com/research/ford/mustang
 Ford,Mustang,2015,body structure,26,24000,40000,68700,38624,64374,110562,257,https://driveclue.com/research/ford/mustang
 Ford,Mustang,2015,exterior lights,26,25000,40000,82000,40234,64374,131966,257,https://driveclue.com/research/ford/mustang
-Ford,Mustang,2016,engine,48,46000,77000,91000,74030,123919,146450,201,https://driveclue.com/research/ford/mustang
-Ford,Mustang,2016,electrical system,39,26600,35000,60000,42809,56327,96561,201,https://driveclue.com/research/ford/mustang
-Ford,Mustang,2016,backup camera,20,28000,50000,72000,45062,80467,115873,201,https://driveclue.com/research/ford/mustang
+Ford,Mustang,2016,engine,48,46000,77000,91000,74030,123919,146450,202,https://driveclue.com/research/ford/mustang
+Ford,Mustang,2016,electrical system,39,26600,35000,60000,42809,56327,96561,202,https://driveclue.com/research/ford/mustang
+Ford,Mustang,2016,backup camera,21,28000,50000,72000,45062,80467,115873,202,https://driveclue.com/research/ford/mustang
 Ford,Mustang,2017,backup camera,31,29000,50000,89000,46671,80467,143232,141,https://driveclue.com/research/ford/mustang
 Ford,Mustang,2017,engine,22,15000,50000,83000,24140,80467,133576,141,https://driveclue.com/research/ford/mustang
 Ford,Mustang,2017,latches/locks,21,46000,62900,125000,74030,101228,201168,141,https://driveclue.com/research/ford/mustang
@@ -1368,10 +1374,10 @@ Ford,Taurus,2013,electrical system,35,29000,77000,106000,46671,123919,170590,424
 Ford,Taurus,2013,transmission/powertrain,34,39400,75500,98000,63408,121505,157716,424,https://driveclue.com/research/ford/taurus
 Ford,Taurus,2014,fuel system,55,66000,82114,115800,106217,132150,186362,164,https://driveclue.com/research/ford/taurus
 Ford,Taurus,2014,steering,50,57602,79500,114014,92701,127943,183488,164,https://driveclue.com/research/ford/taurus
-Ford,Taurus,2015,fuel system,63,60916,80000,111000,98035,128748,178637,195,https://driveclue.com/research/ford/taurus
-Ford,Taurus,2015,backup camera,44,60000,100000,122095,96561,160934,196493,195,https://driveclue.com/research/ford/taurus
-Ford,Taurus,2015,steering,39,48217,85885,110000,77598,138219,177028,195,https://driveclue.com/research/ford/taurus
-Ford,Taurus,2015,engine,24,23470,42000,70000,37771,67592,112654,195,https://driveclue.com/research/ford/taurus
+Ford,Taurus,2015,fuel system,63,60916,80000,111000,98035,128748,178637,196,https://driveclue.com/research/ford/taurus
+Ford,Taurus,2015,backup camera,45,60000,100000,121000,96561,160934,194731,196,https://driveclue.com/research/ford/taurus
+Ford,Taurus,2015,steering,39,48217,85885,110000,77598,138219,177028,196,https://driveclue.com/research/ford/taurus
+Ford,Taurus,2015,engine,24,23470,42000,70000,37771,67592,112654,196,https://driveclue.com/research/ford/taurus
 Ford,Transit,2015,transmission/powertrain,50,69000,98000,153533,111045,157716,247087,117,https://driveclue.com/research/ford/transit
 Ford,Transit,2015,engine,28,59000,75000,109000,94951,120701,175418,117,https://driveclue.com/research/ford/transit
 Ford,Transit,2015,fuel system,20,35600,109000,120000,57293,175418,193121,117,https://driveclue.com/research/ford/transit
@@ -1426,7 +1432,7 @@ GMC,Sierra,2014,brakes,110,60000,81000,135000,96561,130357,217261,584,https://dr
 GMC,Sierra,2014,electrical system,83,40300,64000,91000,64857,102998,146450,584,https://driveclue.com/research/gmc/sierra
 GMC,Sierra,2014,stability control,54,55000,71000,88124,88514,114263,141822,584,https://driveclue.com/research/gmc/sierra
 GMC,Sierra,2014,engine,51,45000,81000,160000,72420,130357,257495,584,https://driveclue.com/research/gmc/sierra
-GMC,Sierra,2015,brakes,180,43000,59000,78000,69202,94951,125529,573,https://driveclue.com/research/gmc/sierra
+GMC,Sierra,2015,brakes,180,43000,60000,78000,69202,96561,125529,573,https://driveclue.com/research/gmc/sierra
 GMC,Sierra,2015,exterior lights,85,776,7000,23000,1249,11265,37015,573,https://driveclue.com/research/gmc/sierra
 GMC,Sierra,2015,electrical system,63,41000,63000,90100,65983,101389,145002,573,https://driveclue.com/research/gmc/sierra
 GMC,Sierra,2015,transmission/powertrain,63,18000,75000,129000,28968,120701,207605,573,https://driveclue.com/research/gmc/sierra
@@ -1441,8 +1447,8 @@ GMC,Sierra,2017,transmission/powertrain,72,25000,60000,100000,40234,96561,160934
 GMC,Sierra,2017,brakes,65,30300,48000,60000,48763,77249,96561,214,https://driveclue.com/research/gmc/sierra
 GMC,Sierra,2017,engine,32,55113,76000,104000,88696,122310,167372,214,https://driveclue.com/research/gmc/sierra
 GMC,Sierra,2017,electrical system,22,48000,56000,80000,77249,90123,128748,214,https://driveclue.com/research/gmc/sierra
-GMC,Sierra,2018,transmission/powertrain,61,28000,66000,94600,45062,106217,152244,152,https://driveclue.com/research/gmc/sierra
-GMC,Sierra,2018,engine,26,47000,84267,128000,75639,135615,205996,152,https://driveclue.com/research/gmc/sierra
+GMC,Sierra,2018,transmission/powertrain,61,28000,66000,94600,45062,106217,152244,153,https://driveclue.com/research/gmc/sierra
+GMC,Sierra,2018,engine,26,47000,84267,128000,75639,135615,205996,153,https://driveclue.com/research/gmc/sierra
 GMC,Sierra,2019,brakes,79,5000,11892,42320,8047,19138,68107,238,https://driveclue.com/research/gmc/sierra
 GMC,Sierra,2019,engine,69,73000,95000,115000,117482,152888,185075,238,https://driveclue.com/research/gmc/sierra
 GMC,Sierra,2019,transmission/powertrain,44,30000,57000,91000,48280,91733,146450,238,https://driveclue.com/research/gmc/sierra
@@ -1472,7 +1478,7 @@ GMC,Terrain,2012,electrical system,21,63575,78000,95000,102314,125529,152888,253
 GMC,Terrain,2013,engine,134,70000,98000,125000,112654,157716,201168,232,https://driveclue.com/research/gmc/terrain
 GMC,Terrain,2013,transmission/powertrain,32,77768,97000,136059,125155,156106,218966,232,https://driveclue.com/research/gmc/terrain
 GMC,Terrain,2013,wipers/visibility,30,48000,60000,77000,77249,96561,123919,232,https://driveclue.com/research/gmc/terrain
-GMC,Terrain,2014,engine,81,71000,95000,123000,114263,152888,197949,190,https://driveclue.com/research/gmc/terrain
+GMC,Terrain,2014,engine,81,70000,95000,123000,112654,152888,197949,190,https://driveclue.com/research/gmc/terrain
 GMC,Terrain,2014,wipers/visibility,61,70000,91000,110000,112654,146450,177028,190,https://driveclue.com/research/gmc/terrain
 GMC,Terrain,2014,electrical system,21,20000,40000,86000,32187,64374,138404,190,https://driveclue.com/research/gmc/terrain
 GMC,Terrain,2015,wipers/visibility,82,61000,74115,99536,98170,119277,160188,168,https://driveclue.com/research/gmc/terrain
@@ -1497,7 +1503,7 @@ GMC,Yukon,2016,exterior lights,83,40425,60000,80000,65058,96561,128748,179,https
 GMC,Yukon,2016,electrical system,28,28000,44000,63490,45062,70811,102177,179,https://driveclue.com/research/gmc/yukon
 GMC,Yukon,2016,brakes,26,50000,60000,108959,80467,96561,175353,179,https://driveclue.com/research/gmc/yukon
 GMC,Yukon,2016,transmission/powertrain,24,80100,92000,119637,128908,148060,192537,179,https://driveclue.com/research/gmc/yukon
-GMC,Yukon,2017,brakes,21,43000,62000,85000,69202,99779,136794,76,https://driveclue.com/research/gmc/yukon
+GMC,Yukon,2017,brakes,22,43000,75000,95000,69202,120701,152888,77,https://driveclue.com/research/gmc/yukon
 GMC,Yukon,2021,engine,42,67000,81000,102000,107826,130357,164153,71,https://driveclue.com/research/gmc/yukon
 GMC,Yukon XL,2015,exterior lights,102,53000,72000,87000,85295,115873,140013,199,https://driveclue.com/research/gmc/yukon-xl
 GMC,Yukon XL,2015,brakes,41,60000,77000,105000,96561,123919,168981,199,https://driveclue.com/research/gmc/yukon-xl
@@ -1526,12 +1532,12 @@ Honda,Accord,2013,engine,132,20000,46500,70000,32187,74834,112654,856,https://dr
 Honda,Accord,2013,transmission/powertrain,69,9500,50965,75000,15289,82020,120701,856,https://driveclue.com/research/honda/accord
 Honda,Accord,2013,brakes,44,45000,88874,132000,72420,143029,212433,856,https://driveclue.com/research/honda/accord
 Honda,Accord,2013,speed control,33,2600,13500,82000,4184,21726,131966,856,https://driveclue.com/research/honda/accord
-Honda,Accord,2014,electrical system,246,36000,54000,81000,57936,86905,130357,580,https://driveclue.com/research/honda/accord
-Honda,Accord,2014,engine,124,36100,55000,86000,58097,88514,138404,580,https://driveclue.com/research/honda/accord
-Honda,Accord,2014,steering,62,28000,59000,80000,45062,94951,128748,580,https://driveclue.com/research/honda/accord
-Honda,Accord,2014,brakes,46,58000,93000,155000,93342,149669,249448,580,https://driveclue.com/research/honda/accord
-Honda,Accord,2014,transmission/powertrain,40,34000,97000,143000,54718,156106,230136,580,https://driveclue.com/research/honda/accord
-Honda,Accord,2014,speed control,32,3000,9860,35545,4828,15868,57204,580,https://driveclue.com/research/honda/accord
+Honda,Accord,2014,electrical system,246,36000,54000,81000,57936,86905,130357,581,https://driveclue.com/research/honda/accord
+Honda,Accord,2014,engine,124,36100,55000,86000,58097,88514,138404,581,https://driveclue.com/research/honda/accord
+Honda,Accord,2014,steering,62,28000,59000,80000,45062,94951,128748,581,https://driveclue.com/research/honda/accord
+Honda,Accord,2014,brakes,46,58000,93000,155000,93342,149669,249448,581,https://driveclue.com/research/honda/accord
+Honda,Accord,2014,transmission/powertrain,41,34065,85636,143000,54822,137818,230136,581,https://driveclue.com/research/honda/accord
+Honda,Accord,2014,speed control,32,3000,9860,35545,4828,15868,57204,581,https://driveclue.com/research/honda/accord
 Honda,Accord,2015,electrical system,154,33000,52000,79000,53108,83686,127138,387,https://driveclue.com/research/honda/accord
 Honda,Accord,2015,engine,81,21000,60000,93000,33796,96561,149669,387,https://driveclue.com/research/honda/accord
 Honda,Accord,2015,steering,33,39999,77000,113000,64372,123919,181856,387,https://driveclue.com/research/honda/accord
@@ -1645,8 +1651,8 @@ Honda,CR-V,2019,engine,47,5000,30000,85000,8047,48280,136794,300,https://drivecl
 Honda,CR-V,2019,forward collision avoidance,38,16000,25005,39000,25750,40242,62764,300,https://driveclue.com/research/honda/cr-v
 Honda,CR-V,2019,brakes,32,6000,22000,44000,9656,35406,70811,300,https://driveclue.com/research/honda/cr-v
 Honda,CR-V,2019,steering,29,25500,48000,55000,41038,77249,88514,300,https://driveclue.com/research/honda/cr-v
-Honda,CR-V,2020,engine,23,39000,51000,100699,62764,82077,162059,103,https://driveclue.com/research/honda/cr-v
-Honda,CR-V,2021,steering,20,35000,42000,58000,56327,67592,93342,62,https://driveclue.com/research/honda/cr-v
+Honda,CR-V,2020,engine,23,39000,51000,100699,62764,82077,162059,104,https://driveclue.com/research/honda/cr-v
+Honda,CR-V,2021,steering,20,35000,42000,58000,56327,67592,93342,63,https://driveclue.com/research/honda/cr-v
 Honda,Fit,2013,air bags,21,13000,18200,34000,20921,29290,54718,81,https://driveclue.com/research/honda/fit
 Honda,Fit,2015,electrical system,55,37000,50000,80400,59546,80467,129391,151,https://driveclue.com/research/honda/fit
 Honda,Fit,2015,engine,25,37000,48000,65891,59546,77249,106041,151,https://driveclue.com/research/honda/fit
@@ -1681,12 +1687,12 @@ Honda,Odyssey,2018,transmission/powertrain,48,17000,52000,108900,27359,83686,175
 Honda,Odyssey,2018,engine,41,90000,100000,126000,144841,160934,202777,265,https://driveclue.com/research/honda/odyssey
 Honda,Odyssey,2018,body structure,30,6300,15000,70000,10139,24140,112654,265,https://driveclue.com/research/honda/odyssey
 Honda,Odyssey,2018,fuel system,27,52000,80000,122000,83686,128748,196340,265,https://driveclue.com/research/honda/odyssey
-Honda,Odyssey,2019,electrical system,51,15280,66500,120000,24591,107021,193121,190,https://driveclue.com/research/honda/odyssey
+Honda,Odyssey,2019,electrical system,51,16000,66500,120000,25750,107021,193121,190,https://driveclue.com/research/honda/odyssey
 Honda,Odyssey,2019,transmission/powertrain,39,7000,58277,120000,11265,93788,193121,190,https://driveclue.com/research/honda/odyssey
 Honda,Odyssey,2019,fuel system,36,60000,79000,97000,96561,127138,156106,190,https://driveclue.com/research/honda/odyssey
 Honda,Odyssey,2019,engine,30,65000,94800,114000,104607,152566,183465,190,https://driveclue.com/research/honda/odyssey
 Honda,Odyssey,2020,electrical system,20,6000,39000,88000,9656,62764,141622,58,https://driveclue.com/research/honda/odyssey
-Honda,Passport,2019,electrical system,38,2800,10000,56000,4506,16093,90123,95,https://driveclue.com/research/honda/passport
+Honda,Passport,2019,electrical system,38,2800,15350,56000,4506,24703,90123,95,https://driveclue.com/research/honda/passport
 Honda,Pilot,2010,engine,22,77000,109369,123000,123919,176012,197949,66,https://driveclue.com/research/honda/pilot
 Honda,Pilot,2011,brakes,37,20000,30000,57000,32187,48280,91733,194,https://driveclue.com/research/honda/pilot
 Honda,Pilot,2011,steering,30,30000,58000,90000,48280,93342,144841,194,https://driveclue.com/research/honda/pilot
@@ -1833,7 +1839,7 @@ Hyundai,Sonata,2013,engine,461,72817,100200,128000,117188,161256,205996,1152,htt
 Hyundai,Sonata,2013,steering,241,22900,65000,96000,36854,104607,154497,1152,https://driveclue.com/research/hyundai/sonata
 Hyundai,Sonata,2013,electrical system,137,60000,93052,135000,96561,149753,217261,1152,https://driveclue.com/research/hyundai/sonata
 Hyundai,Sonata,2013,exterior lights,106,65000,90000,131589,104607,144841,211772,1152,https://driveclue.com/research/hyundai/sonata
-Hyundai,Sonata,2013,brakes,102,40250,80000,126000,64776,128748,202777,1152,https://driveclue.com/research/hyundai/sonata
+Hyundai,Sonata,2013,brakes,102,41000,80000,126000,65983,128748,202777,1152,https://driveclue.com/research/hyundai/sonata
 Hyundai,Sonata,2013,fuel system,85,83000,109900,143000,133576,176867,230136,1152,https://driveclue.com/research/hyundai/sonata
 Hyundai,Sonata,2014,engine,162,63315,99000,125000,101896,159325,201168,398,https://driveclue.com/research/hyundai/sonata
 Hyundai,Sonata,2014,electrical system,78,50100,80000,100300,80628,128748,161417,398,https://driveclue.com/research/hyundai/sonata
@@ -1852,10 +1858,10 @@ Hyundai,Sonata,2016,electrical system,58,53000,88385,110000,85295,142242,177028,
 Hyundai,Sonata,2016,brakes,33,32500,88385,130000,52304,142242,209215,348,https://driveclue.com/research/hyundai/sonata
 Hyundai,Sonata,2016,transmission/powertrain,29,41000,62100,138000,65983,99940,222089,348,https://driveclue.com/research/hyundai/sonata
 Hyundai,Sonata,2016,exterior lights,23,35000,82459,110000,56327,132705,177028,348,https://driveclue.com/research/hyundai/sonata
-Hyundai,Sonata,2017,engine,132,66000,92672,131000,106217,149141,210824,281,https://driveclue.com/research/hyundai/sonata
-Hyundai,Sonata,2017,steering,57,23000,59011,75000,37015,94969,120701,281,https://driveclue.com/research/hyundai/sonata
-Hyundai,Sonata,2017,electrical system,25,20000,80000,105000,32187,128748,168981,281,https://driveclue.com/research/hyundai/sonata
-Hyundai,Sonata,2017,transmission/powertrain,21,15494,37500,69000,24935,60350,111045,281,https://driveclue.com/research/hyundai/sonata
+Hyundai,Sonata,2017,engine,133,66000,92672,125000,106217,149141,201168,282,https://driveclue.com/research/hyundai/sonata
+Hyundai,Sonata,2017,steering,57,23000,59011,75000,37015,94969,120701,282,https://driveclue.com/research/hyundai/sonata
+Hyundai,Sonata,2017,electrical system,25,20000,80000,105000,32187,128748,168981,282,https://driveclue.com/research/hyundai/sonata
+Hyundai,Sonata,2017,transmission/powertrain,21,15494,37500,69000,24935,60350,111045,282,https://driveclue.com/research/hyundai/sonata
 Hyundai,Sonata,2018,engine,68,33000,67000,103235,53108,107826,166141,135,https://driveclue.com/research/hyundai/sonata
 Hyundai,Sonata,2018,electrical system,27,20500,72000,125000,32992,115873,201168,135,https://driveclue.com/research/hyundai/sonata
 Hyundai,Sonata,2019,engine,22,49000,90000,140000,78858,144841,225308,46,https://driveclue.com/research/hyundai/sonata
@@ -1903,10 +1909,10 @@ Hyundai,Veracruz,2011,electrical system,22,51000,80000,100000,82077,128748,16093
 Hyundai,Veracruz,2012,engine,24,92000,129000,170000,148060,207605,273588,40,https://driveclue.com/research/hyundai/veracruz
 Infiniti,G37,2010,air bags,24,40000,58000,80000,64374,93342,128748,55,https://driveclue.com/research/infiniti/g37
 Infiniti,G37,2011,air bags,28,47000,60000,83653,75639,96561,134626,61,https://driveclue.com/research/infiniti/g37
-Infiniti,JX35,2013,air bags,65,2800,10000,50000,4506,16093,80467,202,https://driveclue.com/research/infiniti/jx35
-Infiniti,JX35,2013,transmission/powertrain,57,88000,114000,147000,141622,183465,236574,202,https://driveclue.com/research/infiniti/jx35
-Infiniti,JX35,2013,brakes,25,10370,30500,113320,16689,49085,182371,202,https://driveclue.com/research/infiniti/jx35
-Infiniti,JX35,2013,electrical system,25,5000,29000,76760,8047,46671,123533,202,https://driveclue.com/research/infiniti/jx35
+Infiniti,JX35,2013,air bags,67,2800,10000,50000,4506,16093,80467,214,https://driveclue.com/research/infiniti/jx35
+Infiniti,JX35,2013,transmission/powertrain,61,80600,114000,147000,129713,183465,236574,214,https://driveclue.com/research/infiniti/jx35
+Infiniti,JX35,2013,brakes,26,7174,30000,113320,11545,48280,182371,214,https://driveclue.com/research/infiniti/jx35
+Infiniti,JX35,2013,electrical system,26,5000,29000,76760,8047,46671,123533,214,https://driveclue.com/research/infiniti/jx35
 Infiniti,Q50,2014,steering,73,1567,12000,73000,2522,19312,117482,136,https://driveclue.com/research/infiniti/q50
 Infiniti,Q50,2014,electrical system,39,3775,38000,73000,6075,61155,117482,136,https://driveclue.com/research/infiniti/q50
 Infiniti,QX50,2019,engine,29,59021,94000,115000,94985,151278,185075,52,https://driveclue.com/research/infiniti/qx50
@@ -1918,17 +1924,17 @@ Jaguar,XF,2010,fuel system,51,59236,86000,104000,95331,138404,167372,71,https://
 Jaguar,XF,2011,fuel system,28,57000,67614,91000,91733,108814,146450,51,https://driveclue.com/research/jaguar/xf
 Jeep,Cherokee,2014,transmission/powertrain,1087,18000,46000,85000,28968,74030,136794,1832,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2014,engine,398,19000,46000,80000,30578,74030,128748,1832,https://driveclue.com/research/jeep/cherokee
-Jeep,Cherokee,2014,electrical system,276,25000,55000,85000,40234,88514,136794,1832,https://driveclue.com/research/jeep/cherokee
+Jeep,Cherokee,2014,electrical system,276,25000,55000,86000,40234,88514,138404,1832,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2014,speed control,140,10600,30000,65000,17059,48280,104607,1832,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2014,fuel system,134,34780,53000,80000,55973,85295,128748,1832,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2014,steering,97,10700,30000,60000,17220,48280,96561,1832,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2015,transmission/powertrain,731,8100,39065,85000,13036,62869,136794,1203,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2015,engine,263,10443,47531,80000,16806,76494,128748,1203,https://driveclue.com/research/jeep/cherokee
-Jeep,Cherokee,2015,electrical system,180,17500,47500,85000,28164,76444,136794,1203,https://driveclue.com/research/jeep/cherokee
+Jeep,Cherokee,2015,electrical system,180,17500,47500,88000,28164,76444,141622,1203,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2015,speed control,88,4000,24000,54000,6437,38624,86905,1203,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2015,brakes,61,3466,31000,95000,5578,49890,152888,1203,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2015,steering,46,14000,29000,90000,22531,46671,144841,1203,https://driveclue.com/research/jeep/cherokee
-Jeep,Cherokee,2016,transmission/powertrain,368,41000,65000,94627,65983,104607,152287,858,https://driveclue.com/research/jeep/cherokee
+Jeep,Cherokee,2016,transmission/powertrain,368,41000,66000,94627,65983,106217,152287,858,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2016,engine,218,30000,49000,68000,48280,78858,109435,858,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2016,electrical system,170,32000,53000,84950,51499,85295,136714,858,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2016,speed control,53,18000,36500,54000,28968,58741,86905,858,https://driveclue.com/research/jeep/cherokee
@@ -1950,7 +1956,7 @@ Jeep,Cherokee,2019,steering,65,9000,28000,87846,14484,45062,141374,739,https://d
 Jeep,Cherokee,2019,brakes,46,6500,41000,77000,10461,65983,123919,739,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2019,speed control,37,2500,11131,31750,4023,17914,51097,739,https://driveclue.com/research/jeep/cherokee
 Jeep,Cherokee,2020,transmission/powertrain,53,50500,68000,86000,81272,109435,138404,97,https://driveclue.com/research/jeep/cherokee
-Jeep,Cherokee,2021,transmission/powertrain,23,45000,73000,99000,72420,117482,159325,40,https://driveclue.com/research/jeep/cherokee
+Jeep,Cherokee,2021,transmission/powertrain,23,45000,75000,99000,72420,120701,159325,40,https://driveclue.com/research/jeep/cherokee
 Jeep,Compass,2011,engine,34,34037,64000,90317,54777,102998,145351,126,https://driveclue.com/research/jeep/compass
 Jeep,Compass,2011,transmission/powertrain,29,34037,76000,107000,54777,122310,172200,126,https://driveclue.com/research/jeep/compass
 Jeep,Compass,2012,fuel system,29,44000,63000,82000,70811,101389,131966,127,https://driveclue.com/research/jeep/compass
@@ -1967,7 +1973,7 @@ Jeep,Compass,2016,engine,103,57000,70000,90000,91733,112654,144841,174,https://d
 Jeep,Compass,2016,electrical system,31,42000,62000,74650,67592,99779,120138,174,https://driveclue.com/research/jeep/compass
 Jeep,Compass,2016,transmission/powertrain,26,48950,79000,110000,78777,127138,177028,174,https://driveclue.com/research/jeep/compass
 Jeep,Compass,2017,electrical system,53,12300,27000,53000,19795,43452,85295,154,https://driveclue.com/research/jeep/compass
-Jeep,Compass,2017,engine,46,17700,39000,67000,28485,62764,107826,154,https://driveclue.com/research/jeep/compass
+Jeep,Compass,2017,engine,46,17700,43500,67000,28485,70006,107826,154,https://driveclue.com/research/jeep/compass
 Jeep,Compass,2017,transmission/powertrain,35,37000,61000,90862,59546,98170,146228,154,https://driveclue.com/research/jeep/compass
 Jeep,Compass,2018,engine,274,10800,29677,52000,17381,47761,83686,453,https://driveclue.com/research/jeep/compass
 Jeep,Compass,2018,electrical system,132,17000,35073,57000,27359,56445,91733,453,https://driveclue.com/research/jeep/compass
@@ -1978,7 +1984,7 @@ Jeep,Compass,2019,engine,45,12000,43000,60000,19312,69202,96561,100,https://driv
 Jeep,Compass,2019,electrical system,37,28000,45000,63000,45062,72420,101389,100,https://driveclue.com/research/jeep/compass
 Jeep,Compass,2020,engine,20,34000,40000,97000,54718,64374,156106,33,https://driveclue.com/research/jeep/compass
 Jeep,Gladiator,2020,steering,90,400,3000,21633,644,4828,34815,184,https://driveclue.com/research/jeep/gladiator
-Jeep,Gladiator,2020,electrical system,44,47119,56000,76000,75831,90123,122310,184,https://driveclue.com/research/jeep/gladiator
+Jeep,Gladiator,2020,electrical system,44,46000,56000,76000,74030,90123,122310,184,https://driveclue.com/research/jeep/gladiator
 Jeep,Grand Cherokee,2010,electrical system,41,53400,87000,110045,85939,140013,177100,99,https://driveclue.com/research/jeep/grand-cherokee
 Jeep,Grand Cherokee,2011,electrical system,558,47000,70000,110000,75639,112654,177028,1157,https://driveclue.com/research/jeep/grand-cherokee
 Jeep,Grand Cherokee,2011,engine,295,49378,73000,110000,79466,117482,177028,1157,https://driveclue.com/research/jeep/grand-cherokee
@@ -2016,12 +2022,12 @@ Jeep,Grand Cherokee,2016,electrical system,37,23700,55000,150000,38141,88514,241
 Jeep,Grand Cherokee,2017,engine,47,41500,81767,100000,66788,131591,160934,192,https://driveclue.com/research/jeep/grand-cherokee
 Jeep,Grand Cherokee,2017,transmission/powertrain,42,57067,89500,125000,91840,144036,201168,192,https://driveclue.com/research/jeep/grand-cherokee
 Jeep,Grand Cherokee,2017,electrical system,37,28000,44000,80000,45062,70811,128748,192,https://driveclue.com/research/jeep/grand-cherokee
-Jeep,Grand Cherokee,2018,electrical system,80,19000,46000,80000,30578,74030,128748,259,https://driveclue.com/research/jeep/grand-cherokee
-Jeep,Grand Cherokee,2018,engine,51,25000,74000,96685,40234,119091,155599,259,https://driveclue.com/research/jeep/grand-cherokee
-Jeep,Grand Cherokee,2018,transmission/powertrain,45,20005,36000,80000,32195,57936,128748,259,https://driveclue.com/research/jeep/grand-cherokee
-Jeep,Grand Cherokee,2018,brakes,34,40000,70000,88000,64374,112654,141622,259,https://driveclue.com/research/jeep/grand-cherokee
-Jeep,Grand Cherokee,2018,fuel system,26,5298,25000,35000,8526,40234,56327,259,https://driveclue.com/research/jeep/grand-cherokee
-Jeep,Grand Cherokee,2018,speed control,26,4000,17554,34000,6437,28250,54718,259,https://driveclue.com/research/jeep/grand-cherokee
+Jeep,Grand Cherokee,2018,electrical system,81,27500,48000,83000,44257,77249,133576,260,https://driveclue.com/research/jeep/grand-cherokee
+Jeep,Grand Cherokee,2018,engine,51,25000,74000,96685,40234,119091,155599,260,https://driveclue.com/research/jeep/grand-cherokee
+Jeep,Grand Cherokee,2018,transmission/powertrain,46,28285,44000,88312,45520,70811,142124,260,https://driveclue.com/research/jeep/grand-cherokee
+Jeep,Grand Cherokee,2018,brakes,34,40000,70000,88000,64374,112654,141622,260,https://driveclue.com/research/jeep/grand-cherokee
+Jeep,Grand Cherokee,2018,fuel system,26,5298,25000,35000,8526,40234,56327,260,https://driveclue.com/research/jeep/grand-cherokee
+Jeep,Grand Cherokee,2018,speed control,26,4000,17554,34000,6437,28250,54718,260,https://driveclue.com/research/jeep/grand-cherokee
 Jeep,Grand Cherokee,2019,brakes,49,42000,62715,79881,67592,100930,128556,135,https://driveclue.com/research/jeep/grand-cherokee
 Jeep,Grand Cherokee,2019,engine,28,41115,70000,97002,66168,112654,156110,135,https://driveclue.com/research/jeep/grand-cherokee
 Jeep,Grand Cherokee,2019,transmission/powertrain,25,27197,42000,53000,43769,67592,85295,135,https://driveclue.com/research/jeep/grand-cherokee
@@ -2104,7 +2110,7 @@ Jeep,Wrangler,2012,electrical system,113,32000,48000,70000,51499,77249,112654,49
 Jeep,Wrangler,2012,transmission/powertrain,89,10200,19450,40000,16415,31302,64374,494,https://driveclue.com/research/jeep/wrangler
 Jeep,Wrangler,2012,air bags,71,49550,70168,150000,79743,112924,241402,494,https://driveclue.com/research/jeep/wrangler
 Jeep,Wrangler,2012,steering,54,16580,38000,66000,26683,61155,106217,494,https://driveclue.com/research/jeep/wrangler
-Jeep,Wrangler,2012,brakes,33,55000,77700,120000,88514,125046,193121,494,https://driveclue.com/research/jeep/wrangler
+Jeep,Wrangler,2012,brakes,33,55000,80000,120000,88514,128748,193121,494,https://driveclue.com/research/jeep/wrangler
 Jeep,Wrangler,2013,engine,108,45000,65000,92000,72420,104607,148060,355,https://driveclue.com/research/jeep/wrangler
 Jeep,Wrangler,2013,transmission/powertrain,81,10000,30000,69000,16093,48280,111045,355,https://driveclue.com/research/jeep/wrangler
 Jeep,Wrangler,2013,electrical system,65,30958,60000,69120,49822,96561,111238,355,https://driveclue.com/research/jeep/wrangler
@@ -2131,12 +2137,12 @@ Jeep,Wrangler,2017,engine,30,33000,52000,79000,53108,83686,127138,156,https://dr
 Jeep,Wrangler,2017,electrical system,29,16000,30000,67231,25750,48280,108198,156,https://driveclue.com/research/jeep/wrangler
 Jeep,Wrangler,2017,transmission/powertrain,29,7052,26000,46000,11349,41843,74030,156,https://driveclue.com/research/jeep/wrangler
 Jeep,Wrangler,2017,brakes,25,22000,31765,88493,35406,51121,142416,156,https://driveclue.com/research/jeep/wrangler
-Jeep,Wrangler,2018,steering,757,2100,7500,17200,3380,12070,27681,1092,https://driveclue.com/research/jeep/wrangler
-Jeep,Wrangler,2018,suspension,257,4100,9700,18000,6598,15611,28968,1092,https://driveclue.com/research/jeep/wrangler
-Jeep,Wrangler,2018,electrical system,87,20000,60000,88000,32187,96561,141622,1092,https://driveclue.com/research/jeep/wrangler
-Jeep,Wrangler,2018,transmission/powertrain,85,24000,49000,67000,38624,78858,107826,1092,https://driveclue.com/research/jeep/wrangler
-Jeep,Wrangler,2018,body structure,51,2600,6500,20000,4184,10461,32187,1092,https://driveclue.com/research/jeep/wrangler
-Jeep,Wrangler,2018,wheels,50,4125,7200,10000,6639,11587,16093,1092,https://driveclue.com/research/jeep/wrangler
+Jeep,Wrangler,2018,steering,757,2100,7500,17200,3380,12070,27681,1093,https://driveclue.com/research/jeep/wrangler
+Jeep,Wrangler,2018,suspension,257,4100,9700,18000,6598,15611,28968,1093,https://driveclue.com/research/jeep/wrangler
+Jeep,Wrangler,2018,electrical system,88,24000,60000,87000,38624,96561,140013,1093,https://driveclue.com/research/jeep/wrangler
+Jeep,Wrangler,2018,transmission/powertrain,85,24000,49000,67000,38624,78858,107826,1093,https://driveclue.com/research/jeep/wrangler
+Jeep,Wrangler,2018,body structure,51,2600,6500,20000,4184,10461,32187,1093,https://driveclue.com/research/jeep/wrangler
+Jeep,Wrangler,2018,wheels,50,4125,7200,10000,6639,11587,16093,1093,https://driveclue.com/research/jeep/wrangler
 Jeep,Wrangler,2019,steering,241,1200,7367,23000,1931,11856,37015,337,https://driveclue.com/research/jeep/wrangler
 Jeep,Wrangler,2019,suspension,69,6600,16500,29000,10622,26554,46671,337,https://driveclue.com/research/jeep/wrangler
 Jeep,Wrangler,2019,electrical system,41,45000,70000,99000,72420,112654,159325,337,https://driveclue.com/research/jeep/wrangler
@@ -2292,7 +2298,11 @@ Kia,Sportage,2018,engine,29,46300,84000,105000,74513,135185,168981,48,https://dr
 Kia,Telluride,2020,wipers/visibility,94,3000,7500,17000,4828,12070,27359,186,https://driveclue.com/research/kia/telluride
 Kia,Telluride,2020,exterior lights,33,44000,60000,80000,70811,96561,128748,186,https://driveclue.com/research/kia/telluride
 Land Rover,Range Rover,2015,steering,21,63000,83000,109260,101389,133576,175837,33,https://driveclue.com/research/land-rover/range-rover
+Lexus,ES,2011,air bags,31,34000,53400,71210,54718,85939,114601,43,https://driveclue.com/research/lexus/es
 Lexus,HS,2010,brakes,47,7421,99990,161000,11943,160918,259104,96,https://driveclue.com/research/lexus/hs
+Lexus,RX,2010,speed control,44,6992,22800,43000,11253,36693,69202,136,https://driveclue.com/research/lexus/rx
+Lexus,RX,2010,engine,27,89223,128000,170000,143590,205996,273588,136,https://driveclue.com/research/lexus/rx
+Lexus,RX,2010,brakes,21,4367,25000,45000,7028,40234,72420,136,https://driveclue.com/research/lexus/rx
 Lincoln,MKC,2017,engine,40,61000,83000,100000,98170,133576,160934,61,https://driveclue.com/research/lincoln/mkc
 Lincoln,MKS,2013,steering,40,73698,94000,140000,118605,151278,225308,91,https://driveclue.com/research/lincoln/mks
 Lincoln,MKT,2010,steering,24,75000,97000,135000,120701,156106,217261,52,https://driveclue.com/research/lincoln/mkt
@@ -2325,7 +2335,8 @@ Mazda,CX-5,2016,electrical system,34,28350,50000,84000,45625,80467,135185,331,ht
 Mazda,CX-5,2016,wipers/visibility,32,2800,7000,21000,4506,11265,33796,331,https://driveclue.com/research/mazda/cx-5
 Mazda,CX-5,2018,engine,29,31673,75896,100000,50973,122143,160934,81,https://driveclue.com/research/mazda/cx-5
 Mazda,CX-7,2010,engine,20,33500,52000,83000,53913,83686,133576,70,https://driveclue.com/research/mazda/cx-7
-Mazda,CX-9,2010,brakes,62,52000,86524,120000,83686,139247,193121,119,https://driveclue.com/research/mazda/cx-9
+Mazda,CX-9,2010,brakes,76,55000,90000,114000,88514,144841,183465,143,https://driveclue.com/research/mazda/cx-9
+Mazda,CX-9,2010,engine,20,66234,108000,127422,106593,173809,205066,143,https://driveclue.com/research/mazda/cx-9
 Mazda,CX-9,2011,brakes,90,55002,72246,93000,88517,116269,149669,135,https://driveclue.com/research/mazda/cx-9
 Mazda,CX-9,2011,transmission/powertrain,20,64000,90400,118000,102998,145485,189903,135,https://driveclue.com/research/mazda/cx-9
 Mazda,CX-9,2012,brakes,121,40300,58000,83258,64857,93342,133991,167,https://driveclue.com/research/mazda/cx-9
@@ -2376,8 +2387,8 @@ Mercedes-Benz,E-Class,2011,air bags,27,34829,67120,130000,56052,108019,209215,10
 Mercedes-Benz,E-Class,2014,electrical system,22,30509,55000,67300,49099,88514,108309,109,https://driveclue.com/research/mercedes-benz/e-class
 Mercedes-Benz,GLC-Class,2016,brakes,23,2000,6000,8000,3219,9656,12875,63,https://driveclue.com/research/mercedes-benz/glc-class
 Mercedes-Benz,Metris,2016,fuel system,22,13000,30000,41052,20921,48280,66067,62,https://driveclue.com/research/mercedes-benz/metris
-MINI,Cooper,2010,engine,71,40000,57000,78019,64374,91733,125559,130,https://driveclue.com/research/mini/cooper
-MINI,Cooper,2010,electrical system,28,47812,106059,123000,76946,170685,197949,130,https://driveclue.com/research/mini/cooper
+MINI,Cooper,2010,engine,57,41000,57000,75000,65983,91733,120701,96,https://driveclue.com/research/mini/cooper
+MINI,Countryman,2012,engine,24,42581,84000,118421,68527,135185,190580,45,https://driveclue.com/research/mini/countryman
 Mitsubishi,Outlander,2016,transmission/powertrain,33,68000,86000,100000,109435,138404,160934,82,https://driveclue.com/research/mitsubishi/outlander
 Mitsubishi,Outlander Sport,2015,transmission/powertrain,78,42000,79000,100000,67592,127138,160934,112,https://driveclue.com/research/mitsubishi/outlander-sport
 Mitsubishi,Outlander Sport,2015,engine,22,34173,80000,100000,54996,128748,160934,112,https://driveclue.com/research/mitsubishi/outlander-sport
@@ -2410,12 +2421,12 @@ Nissan,Altima,2014,air bags,133,8300,31500,70000,13358,50694,112654,707,https://
 Nissan,Altima,2014,suspension,78,85496,110000,149000,137592,177028,239792,707,https://driveclue.com/research/nissan/altima
 Nissan,Altima,2014,engine,47,34000,74762,117081,54718,120318,188424,707,https://driveclue.com/research/nissan/altima
 Nissan,Altima,2014,steering,42,2100,47750,95000,3380,76846,152888,707,https://driveclue.com/research/nissan/altima
-Nissan,Altima,2015,exterior lights,117,45000,81000,115000,72420,130357,185075,528,https://driveclue.com/research/nissan/altima
-Nissan,Altima,2015,transmission/powertrain,112,36500,68000,94000,58741,109435,151278,528,https://driveclue.com/research/nissan/altima
-Nissan,Altima,2015,air bags,108,17000,49900,66767,27359,80306,107451,528,https://driveclue.com/research/nissan/altima
-Nissan,Altima,2015,engine,39,36500,67600,94000,58741,108792,151278,528,https://driveclue.com/research/nissan/altima
-Nissan,Altima,2015,body structure,39,40000,62000,80000,64374,99779,128748,528,https://driveclue.com/research/nissan/altima
-Nissan,Altima,2015,latches/locks,34,70180,93336,129944,112944,150210,209125,528,https://driveclue.com/research/nissan/altima
+Nissan,Altima,2015,exterior lights,117,45000,81000,115000,72420,130357,185075,529,https://driveclue.com/research/nissan/altima
+Nissan,Altima,2015,transmission/powertrain,112,36500,68000,94000,58741,109435,151278,529,https://driveclue.com/research/nissan/altima
+Nissan,Altima,2015,air bags,108,17000,49900,66767,27359,80306,107451,529,https://driveclue.com/research/nissan/altima
+Nissan,Altima,2015,engine,39,36500,67600,94000,58741,108792,151278,529,https://driveclue.com/research/nissan/altima
+Nissan,Altima,2015,body structure,39,40000,62000,80000,64374,99779,128748,529,https://driveclue.com/research/nissan/altima
+Nissan,Altima,2015,latches/locks,34,70180,93336,129944,112944,150210,209125,529,https://driveclue.com/research/nissan/altima
 Nissan,Altima,2016,transmission/powertrain,132,58000,75000,100000,93342,120701,160934,285,https://driveclue.com/research/nissan/altima
 Nissan,Altima,2016,engine,44,47000,72000,85000,75639,115873,136794,285,https://driveclue.com/research/nissan/altima
 Nissan,Altima,2016,air bags,32,34900,73547,78000,56166,118362,125529,285,https://driveclue.com/research/nissan/altima
@@ -2519,6 +2530,7 @@ Nissan,Rogue,2018,stability control,21,7500,17800,36555,12070,28646,58830,395,ht
 Nissan,Rogue,2019,brakes,80,1800,4700,12600,2897,7564,20278,170,https://driveclue.com/research/nissan/rogue
 Nissan,Rogue,2019,forward collision avoidance,28,15000,19700,40000,24140,31704,64374,170,https://driveclue.com/research/nissan/rogue
 Nissan,Rogue,2019,electrical system,24,4900,16000,53000,7886,25750,85295,170,https://driveclue.com/research/nissan/rogue
+Nissan,Rogue,2021,engine,20,5500,89000,102000,8851,143232,164153,59,https://driveclue.com/research/nissan/rogue
 Nissan,Sentra,2010,electrical system,35,62000,83000,120000,99779,133576,193121,103,https://driveclue.com/research/nissan/sentra
 Nissan,Sentra,2010,engine,34,52000,80000,123236,83686,128748,198329,103,https://driveclue.com/research/nissan/sentra
 Nissan,Sentra,2011,electrical system,30,55000,93000,107000,88514,149669,172200,109,https://driveclue.com/research/nissan/sentra
@@ -2593,7 +2605,7 @@ Ram,1500,2016,engine,225,60000,98500,140000,96561,158520,225308,754,https://driv
 Ram,1500,2016,transmission/powertrain,143,13000,39068,71000,20921,62874,114263,754,https://driveclue.com/research/ram/1500
 Ram,1500,2016,fuel system,135,65000,102000,140000,104607,164153,225308,754,https://driveclue.com/research/ram/1500
 Ram,1500,2016,steering,106,67000,80000,130900,107826,128748,210663,754,https://driveclue.com/research/ram/1500
-Ram,1500,2016,electrical system,78,19000,48000,84000,30578,77249,135185,754,https://driveclue.com/research/ram/1500
+Ram,1500,2016,electrical system,78,19000,48000,85000,30578,77249,136794,754,https://driveclue.com/research/ram/1500
 Ram,1500,2016,brakes,61,72000,97200,115000,115873,156428,185075,754,https://driveclue.com/research/ram/1500
 Ram,1500,2017,engine,78,39000,80000,120700,62764,128748,194248,357,https://driveclue.com/research/ram/1500
 Ram,1500,2017,transmission/powertrain,58,21000,100000,140000,33796,160934,225308,357,https://driveclue.com/research/ram/1500
@@ -2635,10 +2647,10 @@ Ram,2500,2017,brakes,97,42000,68000,115000,67592,109435,185075,199,https://drive
 Ram,2500,2017,engine,25,82293,94000,123200,132438,151278,198271,199,https://driveclue.com/research/ram/2500
 Ram,2500,2017,transmission/powertrain,22,66000,85000,123200,106217,136794,198271,199,https://driveclue.com/research/ram/2500
 Ram,2500,2017,steering,21,32000,60000,84250,51499,96561,135587,199,https://driveclue.com/research/ram/2500
-Ram,2500,2018,brakes,440,37000,60000,90000,59546,96561,144841,517,https://driveclue.com/research/ram/2500
-Ram,2500,2018,electrical system,29,29000,59000,72205,46671,94951,116203,517,https://driveclue.com/research/ram/2500
-Ram,2500,2018,steering,28,37000,60000,108000,59546,96561,173809,517,https://driveclue.com/research/ram/2500
-Ram,2500,2018,transmission/powertrain,22,30000,79790,84000,48280,128410,135185,517,https://driveclue.com/research/ram/2500
+Ram,2500,2018,brakes,441,37000,60000,90000,59546,96561,144841,518,https://driveclue.com/research/ram/2500
+Ram,2500,2018,electrical system,29,29000,59000,72205,46671,94951,116203,518,https://driveclue.com/research/ram/2500
+Ram,2500,2018,steering,28,37000,60000,108000,59546,96561,173809,518,https://driveclue.com/research/ram/2500
+Ram,2500,2018,transmission/powertrain,22,30000,79790,84000,48280,128410,135185,518,https://driveclue.com/research/ram/2500
 Ram,2500,2020,fuel system,20,10000,24000,70000,16093,38624,112654,51,https://driveclue.com/research/ram/2500
 Ram,3500,2013,steering,34,35000,80000,149000,56327,128748,239792,94,https://driveclue.com/research/ram/3500
 Ram,3500,2013,engine,21,8000,37650,86000,12875,60592,138404,94,https://driveclue.com/research/ram/3500
@@ -2746,10 +2758,10 @@ Subaru,Outback,2015,transmission/powertrain,23,6100,30000,35000,9817,48280,56327
 Subaru,Outback,2016,electrical system,145,27500,43000,65000,44257,69202,104607,345,https://driveclue.com/research/subaru/outback
 Subaru,Outback,2016,wipers/visibility,68,5200,42000,58766,8369,67592,94575,345,https://driveclue.com/research/subaru/outback
 Subaru,Outback,2016,transmission/powertrain,32,15000,35042,67000,24140,56395,107826,345,https://driveclue.com/research/subaru/outback
-Subaru,Outback,2017,wipers/visibility,173,24000,40000,60000,38624,64374,96561,506,https://driveclue.com/research/subaru/outback
-Subaru,Outback,2017,electrical system,171,18341,32500,45000,29517,52304,72420,506,https://driveclue.com/research/subaru/outback
-Subaru,Outback,2017,transmission/powertrain,32,9000,32000,41806,14484,51499,67280,506,https://driveclue.com/research/subaru/outback
-Subaru,Outback,2017,engine,21,14241,31952,50000,22919,51422,80467,506,https://driveclue.com/research/subaru/outback
+Subaru,Outback,2017,wipers/visibility,173,24000,40000,60000,38624,64374,96561,507,https://driveclue.com/research/subaru/outback
+Subaru,Outback,2017,electrical system,172,19600,33000,46855,31543,53108,75406,507,https://driveclue.com/research/subaru/outback
+Subaru,Outback,2017,transmission/powertrain,32,9000,32000,41806,14484,51499,67280,507,https://driveclue.com/research/subaru/outback
+Subaru,Outback,2017,engine,21,14241,31952,50000,22919,51422,80467,507,https://driveclue.com/research/subaru/outback
 Subaru,Outback,2018,wipers/visibility,196,15000,28500,41950,24140,45866,67512,477,https://driveclue.com/research/subaru/outback
 Subaru,Outback,2018,electrical system,136,11000,20000,32000,17703,32187,51499,477,https://driveclue.com/research/subaru/outback
 Subaru,Outback,2018,steering,30,1300,6000,12000,2092,9656,19312,477,https://driveclue.com/research/subaru/outback
@@ -2768,7 +2780,7 @@ Tesla,Model 3,2019,electrical system,28,15000,28000,78000,24140,45062,125529,135
 Tesla,Model 3,2019,suspension,28,10000,18000,49000,16093,28968,78858,135,https://driveclue.com/research/tesla/model-3
 Tesla,Model 3,2019,speed control,27,3500,8967,35000,5633,14431,56327,135,https://driveclue.com/research/tesla/model-3
 Tesla,Model S,2012,electrical system,22,68000,83000,110380,109435,133576,177639,41,https://driveclue.com/research/tesla/model-s
-Tesla,Model S,2013,electrical system,119,64500,95000,110400,103803,152888,177672,289,https://driveclue.com/research/tesla/model-s
+Tesla,Model S,2013,electrical system,119,64500,95000,110000,103803,152888,177028,289,https://driveclue.com/research/tesla/model-s
 Tesla,Model S,2013,suspension,80,20000,45000,70000,32187,72420,112654,289,https://driveclue.com/research/tesla/model-s
 Tesla,Model S,2013,transmission/powertrain,21,68752,110400,150000,110646,177672,241402,289,https://driveclue.com/research/tesla/model-s
 Tesla,Model S,2014,electrical system,87,52850,64000,95000,85054,102998,152888,216,https://driveclue.com/research/tesla/model-s
@@ -2809,7 +2821,7 @@ Toyota,Camry,2010,air bags,41,28000,68000,125000,45062,109435,201168,435,https:/
 Toyota,Camry,2010,body structure,41,30000,56756,106000,48280,91340,170590,435,https://driveclue.com/research/toyota/camry
 Toyota,Camry,2011,wipers/visibility,88,50000,69000,90000,80467,111045,144841,423,https://driveclue.com/research/toyota/camry
 Toyota,Camry,2011,speed control,59,6000,23277,52317,9656,37461,84196,423,https://driveclue.com/research/toyota/camry
-Toyota,Camry,2011,air bags,54,26000,65000,93000,41843,104607,149669,423,https://driveclue.com/research/toyota/camry
+Toyota,Camry,2011,air bags,54,34000,65000,93000,54718,104607,149669,423,https://driveclue.com/research/toyota/camry
 Toyota,Camry,2011,brakes,47,11465,39000,72562,18451,62764,116777,423,https://driveclue.com/research/toyota/camry
 Toyota,Camry,2011,body structure,39,40000,71641,94400,64374,115295,151922,423,https://driveclue.com/research/toyota/camry
 Toyota,Camry,2011,transmission/powertrain,32,8200,35900,94000,13197,57775,151278,423,https://driveclue.com/research/toyota/camry
@@ -2910,7 +2922,6 @@ Toyota,Prius,2013,engine,26,42000,84000,140000,67592,135185,225308,172,https://d
 Toyota,Prius,2014,brakes,31,70068,102500,152000,112764,164958,244620,101,https://driveclue.com/research/toyota/prius
 Toyota,Prius,2015,brakes,23,60000,114000,127000,96561,183465,204387,72,https://driveclue.com/research/toyota/prius
 Toyota,Prius,2016,wipers/visibility,34,11000,17800,28000,17703,28646,45062,93,https://driveclue.com/research/toyota/prius
-Toyota,Prius,2017,wipers/visibility,22,5000,7500,14000,8047,12070,22531,83,https://driveclue.com/research/toyota/prius
 Toyota,Prius V,2012,brakes,66,69347,126000,160000,111603,202777,257495,133,https://driveclue.com/research/toyota/prius-v
 Toyota,Prius V,2012,engine,25,88000,138000,160000,141622,222089,257495,133,https://driveclue.com/research/toyota/prius-v
 Toyota,Prius V,2013,brakes,25,63000,120000,131000,101389,193121,210824,65,https://driveclue.com/research/toyota/prius-v
@@ -2949,7 +2960,8 @@ Toyota,RAV4,2019,electrical system,21,31231,62000,115000,50261,99779,185075,296,
 Toyota,RAV4,2020,fuel system,55,359,586,1600,578,943,2575,189,https://driveclue.com/research/toyota/rav4
 Toyota,RAV4,2020,electrical system,50,2135,9000,33846,3436,14484,54470,189,https://driveclue.com/research/toyota/rav4
 Toyota,RAV4,2020,engine,23,26643,35500,65793,42878,57132,105884,189,https://driveclue.com/research/toyota/rav4
-Toyota,RAV4,2021,air bags,23,14000,34777,43956,22531,55968,70740,78,https://driveclue.com/research/toyota/rav4
+Toyota,RAV4,2021,air bags,23,14000,34777,43956,22531,55968,70740,74,https://driveclue.com/research/toyota/rav4
+Toyota,Scion FR-S,2013,engine,120,53610,77800,96000,86277,125207,154497,143,https://driveclue.com/research/toyota/scion-fr-s
 Toyota,Sienna,2010,body structure,48,42000,72000,97975,67592,115873,157675,139,https://driveclue.com/research/toyota/sienna
 Toyota,Sienna,2011,body structure,79,46056,81037,115000,74120,130416,185075,309,https://driveclue.com/research/toyota/sienna
 Toyota,Sienna,2011,electrical system,49,18000,65000,148000,28968,104607,238183,309,https://driveclue.com/research/toyota/sienna
@@ -2959,7 +2971,7 @@ Toyota,Sienna,2011,transmission/powertrain,25,40000,81000,100000,64374,130357,16
 Toyota,Sienna,2011,brakes,24,3900,15600,40000,6276,25106,64374,309,https://driveclue.com/research/toyota/sienna
 Toyota,Sienna,2012,body structure,31,35000,70000,133000,56327,112654,214043,114,https://driveclue.com/research/toyota/sienna
 Toyota,Sienna,2014,body structure,22,44500,68000,95000,71616,109435,152888,101,https://driveclue.com/research/toyota/sienna
-Toyota,Sienna,2015,electrical system,28,13000,35000,205000,20921,56327,329916,126,https://driveclue.com/research/toyota/sienna
+Toyota,Sienna,2015,electrical system,28,13000,36095,205000,20921,58089,329916,126,https://driveclue.com/research/toyota/sienna
 Toyota,Sienna,2015,body structure,28,19000,36095,117000,30578,58089,188293,126,https://driveclue.com/research/toyota/sienna
 Toyota,Tacoma,2010,suspension,34,28000,48000,78000,45062,77249,125529,180,https://driveclue.com/research/toyota/tacoma
 Toyota,Tacoma,2010,speed control,28,1207,6300,21500,1942,10139,34601,180,https://driveclue.com/research/toyota/tacoma
@@ -2997,6 +3009,7 @@ Volkswagen,CC,2012,engine,57,62000,79981,102000,99779,128717,164153,140,https://
 Volkswagen,CC,2012,fuel system,34,55000,75000,90000,88514,120701,144841,140,https://driveclue.com/research/volkswagen/cc
 Volkswagen,CC,2012,air bags,31,31003,60000,80000,49894,96561,128748,140,https://driveclue.com/research/volkswagen/cc
 Volkswagen,CC,2012,electrical system,30,50000,62000,96000,80467,99779,154497,140,https://driveclue.com/research/volkswagen/cc
+Volkswagen,e-Golf,2015,electrical system,20,2800,17653,25555,4506,28410,41127,25,https://driveclue.com/research/volkswagen/e-golf
 Volkswagen,Golf,2010,fuel system,28,10000,29545,40169,16093,47548,64646,53,https://driveclue.com/research/volkswagen/golf
 Volkswagen,Golf,2011,fuel system,44,17260,30500,58500,27777,49085,94147,92,https://driveclue.com/research/volkswagen/golf
 Volkswagen,Golf,2011,engine,24,12100,28000,60000,19473,45062,96561,92,https://driveclue.com/research/volkswagen/golf
@@ -3085,5 +3098,5 @@ Volkswagen,Tiguan,2018,engine,46,7200,18000,44000,11587,28968,70811,143,https://
 Volkswagen,Tiguan,2018,transmission/powertrain,31,7200,18000,60000,11587,28968,96561,143,https://driveclue.com/research/volkswagen/tiguan
 Volkswagen,Tiguan,2018,body structure,24,600,2100,5000,966,3380,8047,143,https://driveclue.com/research/volkswagen/tiguan
 Volvo,S60,2012,engine,49,62785,84500,117000,101043,135990,188293,80,https://driveclue.com/research/volvo/s60
-Volvo,XC90,2016,electrical system,36,6000,16000,65000,9656,25750,104607,86,https://driveclue.com/research/volvo/xc90
-Volvo,XC90,2016,engine,33,11000,75000,105000,17703,120701,168981,86,https://driveclue.com/research/volvo/xc90
+Volvo,XC90,2016,electrical system,37,6000,16000,65000,9656,25750,104607,87,https://driveclue.com/research/volvo/xc90
+Volvo,XC90,2016,engine,34,11000,75000,105000,17703,120701,168981,87,https://driveclue.com/research/volvo/xc90
