@@ -104,7 +104,7 @@
           {
             "name": "complaints",
             "type": "integer",
-            "description": "Owner complaints filed with NHTSA about this model year."
+            "description": "Owner complaints filed with NHTSA about this model year. A BMW series row (\"3 Series\") holds only those filed under the series' own name; its trims' rows hold the rest."
           },
           {
             "name": "complaints_crash_fire_injury",
@@ -114,7 +114,7 @@
           {
             "name": "us_recalls",
             "type": "integer",
-            "description": "NHTSA safety recall campaigns that cover this model year."
+            "description": "NHTSA safety recall campaigns that cover this model year. A BMW series row counts those filed under the series and under its trims, each campaign once."
           },
           {
             "name": "us_serious_recalls",
@@ -124,7 +124,7 @@
           {
             "name": "canada_recalls",
             "type": "integer",
-            "description": "Transport Canada recalls that cover this model year."
+            "description": "Transport Canada recalls that cover this model year. A BMW series row counts only those listed under the series' own name."
           },
           {
             "name": "nhtsa_overall_stars",

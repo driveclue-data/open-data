@@ -567,12 +567,28 @@ recall_number,date,make,model,first_year,last_year,system,compliance,transport_c
 2026-577,2026-11-23,Nissan,Rogue,2026,2026,Brakes,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026577,https://driveclue.com/research/nissan/rogue
 2026-578,2026-11-24,Jeep,Compass,2023,2027,Engine,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026578,https://driveclue.com/research/jeep/compass
 2026-579,2026-11-24,Fiat,500e,2026,2026,Brakes,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026579,https://driveclue.com/research/fiat/500e
+2026-582,2026-11-24,Lincoln,Nautilus,2024,2026,Label,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026582,https://driveclue.com/research/lincoln/nautilus
+2026-583,2026-11-24,Ford,Explorer,2026,2026,Lights And Instruments,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026583,https://driveclue.com/research/ford/explorer
+2026-584,2026-11-24,Ford,Bronco,2026,2026,Fuel System,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026584,https://driveclue.com/research/ford/bronco
 2026-585,2026-11-24,Ford,Bronco Sport,2021,2024,Engine,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026585,https://driveclue.com/research/ford/bronco-sport
 2026-585,2026-11-24,Ford,Escape,2020,2022,Engine,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026585,https://driveclue.com/research/ford/escape
 2026-586,2026-11-24,Ford,Mustang,2019,2019,Visual System,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026586,https://driveclue.com/research/ford/mustang
 2026-586,2026-11-24,Lincoln,Nautilus,2019,2019,Visual System,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026586,https://driveclue.com/research/lincoln/nautilus
 2026-587,2026-11-24,Ford,Transit,2024,2026,Engine,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026587,https://driveclue.com/research/ford/transit
 2026-604,2026-12-04,Mercedes-Benz,Sprinter,2025,2025,Powertrain,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026604,https://driveclue.com/research/mercedes-benz/sprinter
+2026-605,2026-12-04,Mercedes-Benz,EQB-Class,2022,2023,High Voltage,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026605,https://driveclue.com/research/mercedes-benz/eqb-class
+2026-606,2026-12-08,Lucid,Air,2022,2026,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026606,https://driveclue.com/research/lucid/air
+2026-611,2026-12-10,Ram,1500,2025,2025,Brakes,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026611,https://driveclue.com/research/ram/1500
+2026-612,2026-12-10,Ram,1500,2018,2020,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026612,https://driveclue.com/research/ram/1500
+2026-612,2026-12-10,Ram,2500,2018,2020,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026612,https://driveclue.com/research/ram/2500
+2026-612,2026-12-10,Ram,3500,2018,2020,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026612,https://driveclue.com/research/ram/3500
+2026-613,2026-12-10,Mazda,Mazda6,2005,2008,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026613,https://driveclue.com/research/mazda/mazda6
+2026-613,2026-12-10,Mazda,MPV,2005,2006,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026613,https://driveclue.com/research/mazda/mpv
+2026-613,2026-12-10,Mazda,RX-8,2005,2011,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026613,https://driveclue.com/research/mazda/rx-8
+2026-614,2026-12-14,Ford,F-250,2025,2025,Lights And Instruments,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026614,https://driveclue.com/research/ford/f-250
+2026-614,2026-12-14,Ford,F-350,2025,2025,Lights And Instruments,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026614,https://driveclue.com/research/ford/f-350
+2026-615,2026-12-14,Ford,Mustang,2018,2018,Lights And Instruments,true,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026615,https://driveclue.com/research/ford/mustang
+2026-618,2026-12-14,Ford,Mustang,2018,2023,Airbag,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026618,https://driveclue.com/research/ford/mustang
 2026-631,2026-12-16,Audi,Q3,2019,2021,Steering,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026631,https://driveclue.com/research/audi/q3
 2026-631,2026-12-16,Volkswagen,Atlas,2018,2022,Steering,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026631,https://driveclue.com/research/volkswagen/atlas
 2026-631,2026-12-16,Volkswagen,Atlas Cross Sport,2021,2021,Steering,false,https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2026631,https://driveclue.com/research/volkswagen/atlas-cross-sport

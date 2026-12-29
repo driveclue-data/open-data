@@ -8,10 +8,10 @@ This repository is a snapshot taken 2026-12-29. The live files, updated as the a
 
 | Dataset | Files | Rows |
 | --- | --- | --- |
-| [Used car reliability by model year: complaints, recalls and Lemon Scores](#used-car-reliability) | [used-car-reliability.csv](data/used-car-reliability.csv) | 7,296 |
+| [Used car reliability by model year: complaints, recalls and Lemon Scores](#used-car-reliability) | [used-car-reliability.csv](data/used-car-reliability.csv) | 7,294 |
 | [At what mileage car problems start: owner-reported mileage by model year and problem area](#car-problem-mileage) | [car-problem-mileage.csv](data/car-problem-mileage.csv) | 3,101 |
 | [Car complaints by U.S. state: NHTSA owner complaints by state, model and problem area](#car-complaints-by-state) | [car-complaints-by-state-and-model.csv](data/car-complaints-by-state-and-model.csv)<br>[car-complaints-by-state-and-area.csv](data/car-complaints-by-state-and-area.csv) | 19,193<br>1,286 |
-| [Car recalls of 2026: every NHTSA and Transport Canada recall, by model](#car-recalls-2026) | [car-recalls-2026.csv](data/car-recalls-2026.csv)<br>[car-recalls-2026-by-model.csv](data/car-recalls-2026-by-model.csv)<br>[canada-recalls-2026.csv](data/canada-recalls-2026.csv) | 349<br>789<br>583 |
+| [Car recalls of 2026: every NHTSA and Transport Canada recall, by model](#car-recalls-2026) | [car-recalls-2026.csv](data/car-recalls-2026.csv)<br>[car-recalls-2026-by-model.csv](data/car-recalls-2026-by-model.csv)<br>[canada-recalls-2026.csv](data/canada-recalls-2026.csv) | 351<br>796<br>599 |
 | [UK MOT failure rates by make, model and year first used (2025)](#uk-mot-failure-rates) | [uk-mot-2025-failure-rates.csv](data/uk-mot-2025-failure-rates.csv) | 4,225 |
 
 <a id="used-car-reliability"></a>
@@ -27,7 +27,7 @@ Report built from it: [Lemon Score: how used cars are scored](https://driveclue.
 
 #### [used-car-reliability.csv](data/used-car-reliability.csv)
 
-One row per model year with a Lemon Score or NHTSA complaint data. 7,296 rows.
+One row per model year with a Lemon Score or NHTSA complaint data. 7,294 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -40,11 +40,11 @@ One row per model year with a Lemon Score or NHTSA complaint data. 7,296 rows.
 | `score_same_age` | integer | Part of the score (25%): complaints per year on the road against all cars of the same age, 0–100. |
 | `score_recalls` | integer | Part of the score (20%): safety recalls against cars of the same era, 0–100. |
 | `score_crash_rating` | integer | Part of the score (20%): NHTSA's overall crash rating, 0–100. Blank when NHTSA didn't rate the car. |
-| `complaints` | integer | Owner complaints filed with NHTSA about this model year. |
+| `complaints` | integer | Owner complaints filed with NHTSA about this model year. A BMW series row ("3 Series") holds only those filed under the series' own name; its trims' rows hold the rest. |
 | `complaints_crash_fire_injury` | integer | Of those, complaints that report a crash, fire, injury or death. |
-| `us_recalls` | integer | NHTSA safety recall campaigns that cover this model year. |
+| `us_recalls` | integer | NHTSA safety recall campaigns that cover this model year. A BMW series row counts those filed under the series and under its trims, each campaign once. |
 | `us_serious_recalls` | integer | Of those, recalls that tell owners to park the car, or that involve air bags, fuel, brakes or steering. |
-| `canada_recalls` | integer | Transport Canada recalls that cover this model year. |
+| `canada_recalls` | integer | Transport Canada recalls that cover this model year. A BMW series row counts only those listed under the series' own name. |
 | `nhtsa_overall_stars` | integer | NHTSA 5-Star Safety Ratings overall rating, 1–5. Blank when not rated. |
 | `epa_best_combined_mpg` | number | Best combined fuel economy of the model year's versions, U.S. miles per gallon (EPA). Blank when not listed. |
 | `year_to_avoid` | boolean | true for the model's years to avoid: up to three years with at least 20 complaints and at least twice the complaints of the model's median year. Blank for BMW series, whose pages combine their trims. |
@@ -209,7 +209,7 @@ Report built from it: [The most-recalled cars of 2026](https://driveclue.com/lem
 
 #### [car-recalls-2026.csv](data/car-recalls-2026.csv)
 
-One row per NHTSA recall filed in 2026 that names a car DriveClue tracks. 349 rows.
+One row per NHTSA recall filed in 2026 that names a car DriveClue tracks. 351 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -228,7 +228,7 @@ One row per NHTSA recall filed in 2026 that names a car DriveClue tracks. 349 ro
 
 #### [car-recalls-2026-by-model.csv](data/car-recalls-2026-by-model.csv)
 
-One row per NHTSA recall and model it names. 789 rows.
+One row per NHTSA recall and model it names. 796 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
@@ -244,7 +244,7 @@ One row per NHTSA recall and model it names. 789 rows.
 
 #### [canada-recalls-2026.csv](data/canada-recalls-2026.csv)
 
-One row per Transport Canada recall dated 2026 and model it names. 583 rows.
+One row per Transport Canada recall dated 2026 and model it names. 599 rows.
 
 | Column | Type | What it holds |
 | --- | --- | --- |
